@@ -1,65 +1,65 @@
 {
- "as_of": "2026-12-03T22:06:52Z",
+ "as_of": "2026-12-04T11:32:19Z",
  "snapshot": "2026-12-04",
  "repos": [
   {
    "repo": "github/spec-kit",
    "group": "spec",
-   "stars": 153677,
-   "forks": 13814,
+   "stars": 153754,
+   "forks": 13821,
    "created": "2025-08",
    "release": "v1.4.7",
    "release_at": "2026-12-02T11:50:44Z",
    "commits_7d": 50,
    "archived": false,
-   "avg_life": 327.69262993635465,
-   "delta_7d": 1920,
-   "avg_7d": 286.088274706001,
+   "avg_life": 327.46624922461734,
+   "delta_7d": 1997,
+   "avg_7d": 274.66951937036754,
    "base_7d": "2026-11-27",
-   "delta_30d": 4086,
-   "avg_30d": 198.16335786680077,
+   "delta_30d": 4163,
+   "avg_30d": 196.56549018793456,
    "base_30d": "2026-11-13",
-   "trend": 0.6047232673657891,
+   "trend": 0.6002618305042647,
    "released_this_week": true
   },
   {
    "repo": "Fission-AI/OpenSpec",
    "group": "spec",
-   "stars": 76356,
-   "forks": 5248,
+   "stars": 76397,
+   "forks": 5249,
    "created": "2025-08",
-   "release": "@fission-ai/openspec@2.3.0",
+   "release": "v2.3.0",
    "release_at": "2026-12-02T23:48:05Z",
    "commits_7d": 19,
    "archived": false,
-   "avg_life": 157.27986229318833,
-   "delta_7d": 527,
-   "avg_7d": 78.52527123440758,
+   "avg_life": 157.18321764368605,
+   "delta_7d": 568,
+   "avg_7d": 78.12332849392527,
    "base_7d": "2026-11-27",
-   "delta_30d": 1610,
-   "avg_30d": 78.08198878256222,
+   "delta_30d": 1651,
+   "avg_30d": 77.9557108576219,
    "base_30d": "2026-11-13",
-   "trend": 0.49645255053064663,
+   "trend": 0.4959544156573851,
    "released_this_week": true
   },
   {
    "repo": "bmad-code-org/BMAD-METHOD",
    "group": "spec",
-   "stars": 56130,
-   "forks": 6229,
+   "stars": 56167,
+   "forks": 6231,
    "created": "2025-04",
-   "release": "v7.1.0",
-   "release_at": "2026-11-30T06:34:14Z",
-   "commits_7d": 57,
+   "release": "v7.2.0",
+   "release_at": "2026-12-04T01:04:44Z",
+   "commits_7d": 74,
    "archived": false,
-   "avg_life": 93.6592203095172,
-   "delta_7d": 325,
-   "avg_7d": 48.42640066638039,
+   "avg_life": 93.63356868545293,
+   "delta_7d": 362,
+   "avg_7d": 49.78986780774815,
    "base_7d": "2026-11-27",
-   "delta_30d": 801,
-   "avg_30d": 38.84700187256667,
+   "delta_30d": 838,
+   "avg_30d": 39.56807128933201,
    "base_30d": "2026-11-13",
-   "trend": 0.4147696483505664,
+   "trend": 0.4225842488419367,
    "released_this_week": true
   },
   {
@@ -72,249 +72,249 @@
    "release_at": "2026-08-21T06:50:41Z",
    "commits_7d": 0,
    "archived": false,
-   "avg_life": 2.850861295574889,
+   "avg_life": 2.8472693176759107,
    "delta_7d": 0,
    "avg_7d": 0.0,
    "base_7d": "2026-11-27",
    "delta_30d": 9,
-   "avg_30d": 0.4364831671074907,
+   "avg_30d": 0.42495541957516475,
    "base_30d": "2026-11-13",
-   "trend": 0.15310571853671046,
+   "trend": 0.14925016644440064,
    "released_this_week": false
   },
   {
    "repo": "open-gsd/gsd-core",
    "group": "loop",
-   "stars": 12035,
+   "stars": 12047,
    "forks": 866,
    "created": "2026-05",
    "release": "v1.24.0",
    "release_at": "2026-11-29T19:28:28Z",
-   "commits_7d": 93,
+   "commits_7d": 68,
    "archived": false,
-   "avg_life": 61.57967588328937,
-   "delta_7d": 155,
-   "avg_7d": 23.095668010119876,
+   "avg_life": 61.465164078426575,
+   "delta_7d": 167,
+   "avg_7d": 22.969358905784368,
    "base_7d": "2026-11-27",
-   "delta_30d": 535,
-   "avg_30d": 25.94649937805639,
+   "delta_30d": 547,
+   "avg_30d": 25.827846056401683,
    "base_30d": "2026-11-13",
-   "trend": 0.4213484239058392,
+   "trend": 0.42020299536574246,
    "released_this_week": true
   },
   {
    "repo": "open-gsd/gsd-pi",
    "group": "loop",
-   "stars": 1403,
+   "stars": 1404,
    "forks": 123,
    "created": "2026-05",
    "release": "v1.23.0",
    "release_at": "2026-10-29T02:40:27Z",
-   "commits_7d": 2,
+   "commits_7d": 3,
    "archived": false,
-   "avg_life": 7.177915843266491,
-   "delta_7d": 9,
-   "avg_7d": 1.34103878768438,
+   "avg_life": 7.162535281090847,
+   "delta_7d": 10,
+   "avg_7d": 1.3754107129212196,
    "base_7d": "2026-11-27",
-   "delta_30d": 36,
-   "avg_30d": 1.7459326684299628,
+   "delta_30d": 37,
+   "avg_30d": 1.747038947142344,
    "base_30d": "2026-11-13",
-   "trend": 0.24323671474468447,
+   "trend": 0.2439134857394059,
    "released_this_week": false
   },
   {
    "repo": "awslabs/aidlc-workflows",
    "group": "loop",
-   "stars": 6408,
-   "forks": 1149,
+   "stars": 6414,
+   "forks": 1150,
    "created": "2025-11",
    "release": "v2.11.5",
    "release_at": "2026-11-25T06:43:28Z",
-   "commits_7d": 88,
+   "commits_7d": 85,
    "archived": false,
-   "avg_life": 16.644103806313257,
-   "delta_7d": 133,
-   "avg_7d": 19.81757319578028,
+   "avg_life": 16.635519635297705,
+   "delta_7d": 139,
+   "avg_7d": 19.118208909604952,
    "base_7d": "2026-11-27",
-   "delta_30d": 345,
-   "avg_30d": 16.731854739120475,
+   "delta_30d": 351,
+   "avg_30d": 16.573261363431428,
    "base_30d": "2026-11-13",
-   "trend": 1.0052721933141233,
+   "trend": 0.9962575096401451,
    "released_this_week": false
   },
   {
    "repo": "mattpocock/skills",
    "group": "skills",
-   "stars": 338559,
-   "forks": 28556,
+   "stars": 338915,
+   "forks": 28603,
    "created": "2026-02",
    "release": "v1.3.2",
    "release_at": "2026-10-29T10:27:41Z",
-   "commits_7d": 13,
+   "commits_7d": 15,
    "archived": false,
-   "avg_life": 1115.6918390347735,
-   "delta_7d": 4839,
-   "avg_7d": 721.0318548449683,
+   "avg_life": 1114.8101241630718,
+   "delta_7d": 5195,
+   "avg_7d": 714.5258653625735,
    "base_7d": "2026-11-27",
-   "delta_30d": 15311,
-   "avg_30d": 742.5548635091989,
+   "delta_30d": 15667,
+   "avg_30d": 739.7529509426785,
    "base_30d": "2026-11-13",
-   "trend": 0.665555521273339,
+   "trend": 0.6635685619540258,
    "released_this_week": false
   },
   {
    "repo": "obra/superpowers",
    "group": "skills",
-   "stars": 332212,
-   "forks": 29720,
+   "stars": 332578,
+   "forks": 29804,
    "created": "2025-10",
    "release": "v7.0.2",
    "release_at": "2026-11-03T22:17:54Z",
    "commits_7d": 0,
    "archived": false,
-   "avg_life": 790.7958493181187,
-   "delta_7d": 4580,
-   "avg_7d": 682.4397386216067,
+   "avg_life": 790.6144096843949,
+   "delta_7d": 4946,
+   "avg_7d": 680.2781386108352,
    "base_7d": "2026-11-27",
-   "delta_30d": 15275,
-   "avg_30d": 740.8089308407689,
+   "delta_30d": 15641,
+   "avg_30d": 738.5253019527947,
    "base_30d": "2026-11-13",
-   "trend": 0.9367890985765136,
+   "trend": 0.9341156610687205,
    "released_this_week": false
   },
   {
    "repo": "addyosmani/agent-skills",
    "group": "skills",
-   "stars": 122420,
-   "forks": 12739,
+   "stars": 122541,
+   "forks": 12748,
    "created": "2026-02",
    "release": "0.6.19",
    "release_at": "2026-12-03T05:46:21Z",
    "commits_7d": 33,
    "archived": false,
-   "avg_life": 420.5804606234273,
-   "delta_7d": 1778,
-   "avg_7d": 264.92966272253636,
+   "avg_life": 420.188709714482,
+   "delta_7d": 1899,
+   "avg_7d": 261.1904943837396,
    "base_7d": "2026-11-27",
-   "delta_30d": 5553,
-   "avg_30d": 269.31011410532176,
+   "delta_30d": 5674,
+   "avg_30d": 267.91078340772054,
    "base_30d": "2026-11-13",
-   "trend": 0.6403295904572524,
+   "trend": 0.6375963399629794,
    "released_this_week": true
   },
   {
    "repo": "google/elephant-goldfish-model",
    "group": "skills",
-   "stars": 24718,
-   "forks": 1831,
+   "stars": 24804,
+   "forks": 1835,
    "created": "2026-09",
-   "release": "v0.1.1",
-   "release_at": "2026-11-06T21:50:31Z",
-   "commits_7d": 17,
+   "release": "v0.2.0",
+   "release_at": "2026-12-04T01:28:10Z",
+   "commits_7d": 24,
    "archived": false,
-   "avg_life": 304.2845626430318,
-   "delta_7d": 1475,
-   "avg_7d": 219.78135687049559,
+   "avg_life": 303.2551455219303,
+   "delta_7d": 1561,
+   "avg_7d": 214.70161228700238,
    "base_7d": "2026-11-27",
-   "delta_30d": 6407,
-   "avg_30d": 310.7275168508548,
+   "delta_30d": 6493,
+   "avg_30d": 306.58172658906057,
    "base_30d": "2026-11-13",
-   "trend": 1.0211741080515526,
-   "released_this_week": false
+   "trend": 1.0109695783113752,
+   "released_this_week": true
   },
   {
    "repo": "EveryInc/compound-engineering-plugin",
    "group": "candidate",
-   "stars": 26329,
+   "stars": 26331,
    "forks": 2056,
    "created": "2025-10",
    "release": "compound-engineering-v3.40.0",
    "release_at": "2026-11-30T22:58:34Z",
-   "commits_7d": 15,
+   "commits_7d": 21,
    "archived": false,
-   "avg_life": 62.673266295623506,
-   "delta_7d": 79,
-   "avg_7d": 11.771340469674001,
+   "avg_life": 62.594685534121375,
+   "delta_7d": 81,
+   "avg_7d": 11.140826774661878,
    "base_7d": "2026-11-27",
-   "delta_30d": 271,
-   "avg_30d": 13.14299314290333,
+   "delta_30d": 273,
+   "avg_30d": 12.890314393779999,
    "base_30d": "2026-11-13",
-   "trend": 0.20970652911097934,
+   "trend": 0.20593304820987207,
    "released_this_week": true
   },
   {
    "repo": "buildermethods/agent-os",
    "group": "candidate",
-   "stars": 5671,
+   "stars": 5672,
    "forks": 831,
    "created": "2025-07",
    "release": "v3.0.0",
    "release_at": "2026-01-20T17:26:20Z",
    "commits_7d": 0,
    "archived": false,
-   "avg_life": 11.229117991721782,
-   "delta_7d": 27,
-   "avg_7d": 4.0231163630531395,
+   "avg_life": 11.218672881192969,
+   "delta_7d": 28,
+   "avg_7d": 3.851149996179415,
    "base_7d": "2026-11-27",
-   "delta_30d": 69,
-   "avg_30d": 3.3463709478240955,
+   "delta_30d": 70,
+   "avg_30d": 3.305208818917948,
    "base_30d": "2026-11-13",
-   "trend": 0.2980083520621186,
+   "trend": 0.2946167388888586,
    "released_this_week": false
   },
   {
    "repo": "kirodotdev/Kiro",
    "group": "candidate",
-   "stars": 4521,
+   "stars": 4523,
    "forks": 337,
    "created": "2025-06",
    "release": null,
    "release_at": null,
    "commits_7d": 0,
    "archived": false,
-   "avg_life": 8.464370949234889,
-   "delta_7d": 23,
-   "avg_7d": 3.427099124082304,
+   "avg_life": 8.459256748561723,
+   "delta_7d": 25,
+   "avg_7d": 3.438526782303049,
    "base_7d": "2026-11-27",
-   "delta_30d": 59,
-   "avg_30d": 2.8613896510379946,
+   "delta_30d": 61,
+   "avg_30d": 2.8802533993427835,
    "base_30d": "2026-11-13",
-   "trend": 0.3380510693823788,
+   "trend": 0.34048539782558274,
    "released_this_week": false
   },
   {
    "repo": "gotalab/cc-sdd",
    "group": "candidate",
-   "stars": 3791,
-   "forks": 283,
+   "stars": 3792,
+   "forks": 282,
    "created": "2025-07",
    "release": "v3.1.0",
    "release_at": "2026-09-23T07:30:18Z",
    "commits_7d": 0,
    "archived": false,
-   "avg_life": 7.511007935069264,
-   "delta_7d": 9,
-   "avg_7d": 1.34103878768438,
+   "avg_life": 7.504672484887866,
+   "delta_7d": 10,
+   "avg_7d": 1.3754107129212196,
    "base_7d": "2026-11-27",
-   "delta_30d": 29,
-   "avg_30d": 1.4064457606796923,
+   "delta_30d": 30,
+   "avg_30d": 1.4165180652505494,
    "base_30d": "2026-11-13",
-   "trend": 0.1872512681171495,
+   "trend": 0.18875148357279908,
    "released_this_week": false
   },
   {
    "repo": "backnotprop/pstack",
    "group": "candidate",
-   "stars": 5896,
-   "forks": 428,
+   "stars": 5980,
+   "forks": 434,
    "created": "2026-05",
    "release": null,
    "release_at": null,
-   "commits_7d": 16,
+   "commits_7d": 22,
    "archived": false,
-   "avg_life": 30.898734716203688,
-   "delta_7d": 614,
-   "avg_7d": 91.48864618202325,
+   "avg_life": 31.24735219222608,
+   "delta_7d": 698,
+   "avg_7d": 96.00366776190113,
    "base_7d": "2026-11-27",
    "delta_30d": null,
    "avg_30d": null,
@@ -336,8 +336,8 @@
   "addyosmani/agent-skills",
   "github/spec-kit",
   "Fission-AI/OpenSpec",
-  "open-gsd/gsd-core",
   "bmad-code-org/BMAD-METHOD",
+  "open-gsd/gsd-core",
   "kirodotdev/Kiro",
   "buildermethods/agent-os",
   "open-gsd/gsd-pi",
@@ -353,13 +353,13 @@
   },
   {
    "repo": "Fission-AI/OpenSpec",
-   "tag": "@fission-ai/openspec@2.3.0",
+   "tag": "v2.3.0",
    "at": "2026-12-02T23:48:05Z"
   },
   {
    "repo": "bmad-code-org/BMAD-METHOD",
-   "tag": "v7.1.0",
-   "at": "2026-11-30T06:34:14Z"
+   "tag": "v7.2.0",
+   "at": "2026-12-04T01:04:44Z"
   },
   {
    "repo": "open-gsd/gsd-core",
@@ -372,6 +372,11 @@
    "at": "2026-12-03T05:46:21Z"
   },
   {
+   "repo": "google/elephant-goldfish-model",
+   "tag": "v0.2.0",
+   "at": "2026-12-04T01:28:10Z"
+  },
+  {
    "repo": "EveryInc/compound-engineering-plugin",
    "tag": "compound-engineering-v3.40.0",
    "at": "2026-11-30T22:58:34Z"
@@ -381,9 +386,9 @@
   {
    "repo": "Innei/artideck",
    "relevance": "핵심",
-   "stars": 1143,
-   "delta_7d": 168,
-   "avg_life": 25.12043820964681,
+   "stars": 1150,
+   "delta_7d": 175,
+   "avg_life": 24.967358495686497,
    "created": "2026-10-19",
    "first_seen": "2026-11-27",
    "signals": [
@@ -407,18 +412,18 @@
     "claude-skills",
     "codex"
    ],
-   "score": 168
+   "score": 175
   },
   {
    "repo": "EfimSafonov/best-sdd-tools",
    "relevance": "핵심",
-   "stars": 542,
-   "delta_7d": -21,
-   "avg_life": 28.254016330190098,
+   "stars": 541,
+   "delta_7d": -22,
+   "avg_life": 27.402875454053003,
    "created": "2026-11-14",
    "first_seen": "2026-11-24",
    "signals": [
-    "신생 고성장 28/일"
+    "신생 고성장 27/일"
    ],
    "sources": [
     "kw:\"spec driven\"",
@@ -436,18 +441,18 @@
     "sdd",
     "spec-driven-development"
    ],
-   "score": -21
+   "score": -22
   },
   {
    "repo": "tt-a1i/archify",
    "relevance": "주변",
-   "stars": 102924,
-   "delta_7d": 2259,
-   "avg_life": 442.31494489736383,
+   "stars": 103201,
+   "delta_7d": 2536,
+   "avg_life": 442.44182601946443,
    "created": "2026-04-15",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +2,259/주"
+    "급상승 +2,536/주"
    ],
    "sources": [
     "kw:\"agent skills\"",
@@ -468,18 +473,18 @@
     "deepseek-harness",
     "developer-tools"
    ],
-   "score": 2259
+   "score": 2536
   },
   {
    "repo": "paperclipai/paperclip",
    "relevance": "주변",
-   "stars": 119217,
-   "delta_7d": 1790,
-   "avg_life": 431.4842290942812,
+   "stars": 119358,
+   "delta_7d": 1931,
+   "avg_life": 431.12177693289544,
    "created": "2026-03-02",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +1,790/주"
+    "급상승 +1,931/주"
    ],
    "sources": [
     "topic:agent-skills",
@@ -499,18 +504,18 @@
     "autonomous-agents",
     "claude"
    ],
-   "score": 1790
+   "score": 1931
   },
   {
    "repo": "alibaba/open-code-review",
    "relevance": "주변",
-   "stars": 58040,
-   "delta_7d": 1352,
-   "avg_life": 290.45185941327827,
+   "stars": 58172,
+   "delta_7d": 1484,
+   "avg_life": 290.2998456161817,
    "created": "2026-05-18",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +1,352/주"
+    "급상승 +1,484/주"
    ],
    "sources": [
     "topic:agent-skills"
@@ -525,18 +530,18 @@
     "harness",
     "repository-level-context"
    ],
-   "score": 1352
+   "score": 1484
   },
   {
    "repo": "nexu-io/open-design",
    "relevance": "주변",
-   "stars": 110879,
-   "delta_7d": 1170,
-   "avg_life": 504.59827533861477,
+   "stars": 110984,
+   "delta_7d": 1275,
+   "avg_life": 503.79371363900896,
    "created": "2026-04-28",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +1,170/주"
+    "급상승 +1,275/주"
    ],
    "sources": [
     "topic:agent-skills"
@@ -555,18 +560,18 @@
     "deepseek-harness",
     "design-systems"
    ],
-   "score": 1170
+   "score": 1275
   },
   {
    "repo": "alchaincyf/nuwa-skill",
    "relevance": "주변",
-   "stars": 39677,
-   "delta_7d": 555,
-   "avg_life": 163.4602433298296,
+   "stars": 39721,
+   "delta_7d": 599,
+   "avg_life": 163.2652921418311,
    "created": "2026-04-05",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +555/주"
+    "급상승 +599/주"
    ],
    "sources": [
     "topic:agent-skills",
@@ -586,18 +591,18 @@
     "deepseek-harness",
     "dsh-plugin"
    ],
-   "score": 555
+   "score": 599
   },
   {
    "repo": "alchaincyf/huashu-design",
    "relevance": "주변",
-   "stars": 31602,
-   "delta_7d": 511,
-   "avg_life": 138.41775218613753,
+   "stars": 31641,
+   "delta_7d": 550,
+   "avg_life": 138.24987118324253,
    "created": "2026-04-19",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +511/주"
+    "급상승 +550/주"
    ],
    "sources": [
     "topic:claude-skills"
@@ -616,18 +621,18 @@
     "deepseek-harness",
     "design"
    ],
-   "score": 511
+   "score": 550
   },
   {
    "repo": "sickn33/agentic-awesome-skills",
    "relevance": "주변",
-   "stars": 50793,
-   "delta_7d": 384,
-   "avg_life": 157.16644827225483,
+   "stars": 50818,
+   "delta_7d": 409,
+   "avg_life": 156.97212653797408,
    "created": "2026-01-14",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +384/주"
+    "급상승 +409/주"
    ],
    "sources": [
     "kw:\"agent skills\"",
@@ -647,18 +652,18 @@
     "claude-code",
     "claude-code-skills"
    ],
-   "score": 384
+   "score": 409
   },
   {
    "repo": "infiniflow/ragflow",
    "relevance": "주변",
-   "stars": 95113,
-   "delta_7d": 322,
-   "avg_life": 87.4471826090571,
+   "stars": 95163,
+   "delta_7d": 372,
+   "avg_life": 87.44818173330837,
    "created": "2023-12-12",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +322/주"
+    "급상승 +372/주"
    ],
    "sources": [
     "topic:context-engineering"
@@ -677,18 +682,18 @@
     "context-engineering",
     "context-management"
    ],
-   "score": 322
+   "score": 372
   },
   {
    "repo": "ruvnet/ruflo",
    "relevance": "주변",
-   "stars": 82824,
-   "delta_7d": 310,
-   "avg_life": 150.85527173452013,
+   "stars": 82845,
+   "delta_7d": 331,
+   "avg_life": 150.73995020562404,
    "created": "2025-06-02",
    "first_seen": "2026-11-14",
    "signals": [
-    "급상승 +310/주"
+    "급상승 +331/주"
    ],
    "sources": [
     "topic:agentic-workflow"
@@ -707,14 +712,14 @@
     "codex",
     "hnsw"
    ],
-   "score": 310
+   "score": 331
   },
   {
    "repo": "huaxialucaicaizi/ai-startup-skills",
    "relevance": "주변",
    "stars": 902,
    "delta_7d": 191,
-   "avg_life": 21.229293465573306,
+   "avg_life": 20.953451293646975,
    "created": "2026-10-22",
    "first_seen": "2026-11-14",
    "signals": [
@@ -740,11 +745,37 @@
    "score": 191
   },
   {
+   "repo": "soumatheusgomes/vibe-coding-toolkit",
+   "relevance": "주변",
+   "stars": 2613,
+   "delta_7d": 23,
+   "avg_life": 23.436320466793067,
+   "created": "2026-08-14",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "신생 고성장 23/일"
+   ],
+   "sources": [
+    "kw:\"claude code plugin\""
+   ],
+   "hn": null,
+   "description": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
+   "topics": [
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "developer-tools",
+    "llm-agents",
+    "prompts"
+   ],
+   "score": 23
+  },
+  {
    "repo": "mikehasa/golive-skill",
    "relevance": "주변",
    "stars": 1647,
    "delta_7d": 21,
-   "avg_life": 23.08217109388762,
+   "avg_life": 22.902637940943716,
    "created": "2026-09-23",
    "first_seen": "2026-11-14",
    "signals": [
@@ -768,32 +799,6 @@
     "devops"
    ],
    "score": 21
-  },
-  {
-   "repo": "soumatheusgomes/vibe-coding-toolkit",
-   "relevance": "주변",
-   "stars": 2610,
-   "delta_7d": 20,
-   "avg_life": 23.52744539981915,
-   "created": "2026-08-14",
-   "first_seen": "2026-11-14",
-   "signals": [
-    "신생 고성장 24/일"
-   ],
-   "sources": [
-    "kw:\"claude code plugin\""
-   ],
-   "hn": null,
-   "description": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
-   "topics": [
-    "ai-agents",
-    "ai-coding",
-    "claude-code",
-    "developer-tools",
-    "llm-agents",
-    "prompts"
-   ],
-   "score": 20
   }
  ],
  "candidate_pool_size": 368,

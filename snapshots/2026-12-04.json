@@ -1,15 +1,15 @@
 {
- "as_of": "2026-12-03T22:06:52Z",
+ "as_of": "2026-12-04T11:32:19Z",
  "source": "GitHub REST API (authenticated)",
  "repos": {
   "github/spec-kit": {
    "group": "spec",
    "full_name": "github/spec-kit",
-   "stars": 153677,
-   "forks": 13814,
-   "open_issues": 259,
+   "stars": 153754,
+   "forks": 13821,
+   "open_issues": 263,
    "created_at": "2025-08-21T22:54:31Z",
-   "pushed_at": "2026-12-03T19:52:52Z",
+   "pushed_at": "2026-12-03T23:20:49Z",
    "archived": false,
    "description": "💫 Toolkit to help you get started with SDD or any other process!",
    "latest_release": {
@@ -21,15 +21,15 @@
   "Fission-AI/OpenSpec": {
    "group": "spec",
    "full_name": "Fission-AI/OpenSpec",
-   "stars": 76356,
-   "forks": 5248,
-   "open_issues": 220,
+   "stars": 76397,
+   "forks": 5249,
+   "open_issues": 225,
    "created_at": "2025-08-05T10:37:45Z",
-   "pushed_at": "2026-12-03T15:45:04Z",
+   "pushed_at": "2026-12-04T04:47:48Z",
    "archived": false,
    "description": "Spec-driven development (SDD) for AI coding assistants.",
    "latest_release": {
-    "tag": "@fission-ai/openspec@2.3.0",
+    "tag": "v2.3.0",
     "published_at": "2026-12-02T23:48:05Z"
    },
    "commits_7d": 19
@@ -37,18 +37,18 @@
   "bmad-code-org/BMAD-METHOD": {
    "group": "spec",
    "full_name": "bmad-code-org/BMAD-METHOD",
-   "stars": 56130,
-   "forks": 6229,
+   "stars": 56167,
+   "forks": 6231,
    "open_issues": 13,
    "created_at": "2025-04-13T14:54:25Z",
-   "pushed_at": "2026-12-03T15:33:08Z",
+   "pushed_at": "2026-12-04T07:10:16Z",
    "archived": false,
    "description": "Breakthrough Method for Agile Ai Driven Development",
    "latest_release": {
-    "tag": "v7.1.0",
-    "published_at": "2026-11-30T06:34:14Z"
+    "tag": "v7.2.0",
+    "published_at": "2026-12-04T01:04:44Z"
    },
-   "commits_7d": 57
+   "commits_7d": 74
   },
   "modu-ai/moai-adk": {
    "group": "spec",
@@ -57,7 +57,7 @@
    "forks": 223,
    "open_issues": 4,
    "created_at": "2025-09-16T13:07:11Z",
-   "pushed_at": "2026-12-03T21:39:41Z",
+   "pushed_at": "2026-12-04T11:17:59Z",
    "archived": false,
    "description": "Agentic development harness for Claude Code — SPEC-driven plan/run/sync, TRUST 5 quality gates, model+effort routing, and Claude×GLM multi-LLM cost control. Single Go binary, 16 languages, zero deps.",
    "latest_release": {
@@ -69,72 +69,72 @@
   "open-gsd/gsd-core": {
    "group": "loop",
    "full_name": "open-gsd/gsd-core",
-   "stars": 12035,
+   "stars": 12047,
    "forks": 866,
-   "open_issues": 485,
+   "open_issues": 488,
    "created_at": "2026-05-22T11:36:21Z",
-   "pushed_at": "2026-12-03T21:48:11Z",
+   "pushed_at": "2026-12-04T11:16:23Z",
    "archived": false,
    "description": "Git. Ship. Done - Core",
    "latest_release": {
     "tag": "v1.24.0",
     "published_at": "2026-11-29T19:28:28Z"
    },
-   "commits_7d": 93
+   "commits_7d": 68
   },
   "open-gsd/gsd-pi": {
    "group": "loop",
    "full_name": "open-gsd/gsd-pi",
-   "stars": 1403,
+   "stars": 1404,
    "forks": 123,
-   "open_issues": 103,
+   "open_issues": 108,
    "created_at": "2026-05-22T11:03:33Z",
-   "pushed_at": "2026-12-02T06:50:58Z",
+   "pushed_at": "2026-12-04T01:26:14Z",
    "archived": false,
    "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
    "latest_release": {
     "tag": "v1.23.0",
     "published_at": "2026-10-29T02:40:27Z"
    },
-   "commits_7d": 2
+   "commits_7d": 3
   },
   "awslabs/aidlc-workflows": {
    "group": "loop",
    "full_name": "awslabs/aidlc-workflows",
-   "stars": 6408,
-   "forks": 1149,
-   "open_issues": 338,
+   "stars": 6414,
+   "forks": 1150,
+   "open_issues": 342,
    "created_at": "2025-11-13T22:05:08Z",
-   "pushed_at": "2026-12-03T11:33:12Z",
+   "pushed_at": "2026-12-04T11:28:58Z",
    "archived": false,
    "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
    "latest_release": {
     "tag": "v2.11.5",
     "published_at": "2026-11-25T06:43:28Z"
    },
-   "commits_7d": 88
+   "commits_7d": 85
   },
   "mattpocock/skills": {
    "group": "skills",
    "full_name": "mattpocock/skills",
-   "stars": 338559,
-   "forks": 28556,
-   "open_issues": 254,
+   "stars": 338915,
+   "forks": 28603,
+   "open_issues": 253,
    "created_at": "2026-02-03T11:15:53Z",
-   "pushed_at": "2026-12-03T17:58:20Z",
+   "pushed_at": "2026-12-04T09:07:10Z",
    "archived": false,
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "latest_release": {
     "tag": "v1.3.2",
     "published_at": "2026-10-29T10:27:41Z"
    },
-   "commits_7d": 13
+   "commits_7d": 15
   },
   "obra/superpowers": {
    "group": "skills",
    "full_name": "obra/superpowers",
-   "stars": 332212,
-   "forks": 29720,
+   "stars": 332578,
+   "forks": 29804,
    "open_issues": 389,
    "created_at": "2025-10-09T19:45:18Z",
    "pushed_at": "2026-11-28T05:13:56Z",
@@ -149,8 +149,8 @@
   "addyosmani/agent-skills": {
    "group": "skills",
    "full_name": "addyosmani/agent-skills",
-   "stars": 122420,
-   "forks": 12739,
+   "stars": 122541,
+   "forks": 12748,
    "open_issues": 102,
    "created_at": "2026-02-15T20:20:26Z",
    "pushed_at": "2026-12-03T05:46:19Z",
@@ -165,39 +165,39 @@
   "google/elephant-goldfish-model": {
    "group": "skills",
    "full_name": "google/elephant-goldfish-model",
-   "stars": 24718,
-   "forks": 1831,
-   "open_issues": 147,
+   "stars": 24804,
+   "forks": 1835,
+   "open_issues": 138,
    "created_at": "2026-09-13T16:31:06Z",
-   "pushed_at": "2026-12-03T16:11:07Z",
+   "pushed_at": "2026-12-04T06:31:15Z",
    "archived": false,
    "description": "Open-source plugin for designing and reviewing software with agents",
    "latest_release": {
-    "tag": "v0.1.1",
-    "published_at": "2026-11-06T21:50:31Z"
+    "tag": "v0.2.0",
+    "published_at": "2026-12-04T01:28:10Z"
    },
-   "commits_7d": 17
+   "commits_7d": 24
   },
   "EveryInc/compound-engineering-plugin": {
    "group": "candidate",
    "full_name": "EveryInc/compound-engineering-plugin",
-   "stars": 26329,
+   "stars": 26331,
    "forks": 2056,
-   "open_issues": 95,
+   "open_issues": 89,
    "created_at": "2025-10-09T19:43:46Z",
-   "pushed_at": "2026-12-03T21:44:17Z",
+   "pushed_at": "2026-12-04T05:04:18Z",
    "archived": false,
    "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
    "latest_release": {
     "tag": "compound-engineering-v3.40.0",
     "published_at": "2026-11-30T22:58:34Z"
    },
-   "commits_7d": 15
+   "commits_7d": 21
   },
   "buildermethods/agent-os": {
    "group": "candidate",
    "full_name": "buildermethods/agent-os",
-   "stars": 5671,
+   "stars": 5672,
    "forks": 831,
    "open_issues": 1,
    "created_at": "2025-07-16T21:28:59Z",
@@ -213,9 +213,9 @@
   "kirodotdev/Kiro": {
    "group": "candidate",
    "full_name": "kirodotdev/Kiro",
-   "stars": 4521,
+   "stars": 4523,
    "forks": 337,
-   "open_issues": 1765,
+   "open_issues": 1772,
    "created_at": "2025-06-17T19:12:20Z",
    "pushed_at": "2026-11-23T14:55:43Z",
    "archived": false,
@@ -226,8 +226,8 @@
   "gotalab/cc-sdd": {
    "group": "candidate",
    "full_name": "gotalab/cc-sdd",
-   "stars": 3791,
-   "forks": 283,
+   "stars": 3792,
+   "forks": 282,
    "open_issues": 16,
    "created_at": "2025-07-17T04:41:37Z",
    "pushed_at": "2026-10-22T03:43:11Z",
@@ -242,22 +242,22 @@
   "backnotprop/pstack": {
    "group": "candidate",
    "full_name": "backnotprop/pstack",
-   "stars": 5896,
-   "forks": 428,
+   "stars": 5980,
+   "forks": 434,
    "open_issues": 2,
    "created_at": "2026-05-27T02:30:34Z",
-   "pushed_at": "2026-12-03T05:01:19Z",
+   "pushed_at": "2026-12-04T04:45:16Z",
    "archived": false,
    "description": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
    "latest_release": null,
-   "commits_7d": 16
+   "commits_7d": 22
   }
  },
  "candidates": {
   "JetBrains/thinkrail": {
-   "stars": 8542,
+   "stars": 8549,
    "created_at": "2026-07-08T07:40:43Z",
-   "pushed_at": "2026-12-03T22:05:36Z",
+   "pushed_at": "2026-12-04T11:06:25Z",
    "description": "ThinkRail is the agentic IDE that gets better every time you use it",
    "topics": [
     "agent",
@@ -278,10 +278,10 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "sdi2200262/agentic-project-management": {
-   "stars": 2458,
+   "stars": 2459,
    "created_at": "2025-05-12T04:54:35Z",
    "pushed_at": "2026-12-03T11:15:10Z",
    "description": "A Spec-Driven Multi-Agent Framework for AI-Assisted Software Engineering",
@@ -291,12 +291,12 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "spec-kitty/spec-kitty": {
-   "stars": 1759,
+   "stars": 1761,
    "created_at": "2025-10-09T12:29:47Z",
-   "pushed_at": "2026-12-03T17:49:50Z",
+   "pushed_at": "2026-12-04T10:14:19Z",
    "description": "Spec-Driven Development with organizational governance. Specs tell AI agents what to build; Charter governs how they build it. Git-native missions, enforceable workflows, and consistent engineering st",
    "topics": [
     "agentic-coding",
@@ -318,7 +318,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "JuliusBrussee/cavekit": {
    "stars": 1170,
@@ -338,7 +338,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-18",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "zino-rs/zino": {
    "stars": 1155,
@@ -357,12 +357,12 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "cabloy/cabloy": {
    "stars": 987,
    "created_at": "2018-01-14T05:13:19Z",
-   "pushed_at": "2026-12-03T16:17:32Z",
+   "pushed_at": "2026-12-04T08:16:46Z",
    "description": "Cabloy is a Node.js fullstack framework for AI-native vibe coding and spec-driven development, with agent-driven business automation through MCP.",
    "topics": [
     "framework",
@@ -379,10 +379,10 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kaochenlong/spectra-app": {
-   "stars": 780,
+   "stars": 778,
    "created_at": "2026-02-04T03:13:04Z",
    "pushed_at": "2026-11-17T15:32:20Z",
    "description": "Spec-driven development for coding agents — a desktop app, a CLI, and skills for Codex, Claude Code, Cursor, Copilot, Antigravity and Junie",
@@ -404,12 +404,12 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-18",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "devoxx/DevoxxGenieIDEAPlugin": {
    "stars": 697,
    "created_at": "2024-04-14T21:08:14Z",
-   "pushed_at": "2026-12-03T07:55:09Z",
+   "pushed_at": "2026-12-04T09:52:26Z",
    "description": "DevoxxGenie is an agentic plugin for IntelliJ IDEA that uses local LLM's (Ollama, LMStudio, GPT4All, Jan and Llama.cpp) and Cloud based LLMs to help review, test, explain your project code. Latest ver",
    "topics": [
     "anthropic",
@@ -429,10 +429,10 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "EfimSafonov/best-sdd-tools": {
-   "stars": 542,
+   "stars": 541,
    "created_at": "2026-11-14T17:43:11Z",
    "pushed_at": "2026-11-14T17:47:34Z",
    "description": "Opinionated list of the spec-driven development (SDD) tools that matter",
@@ -451,7 +451,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-24",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "aiblueprinthq/ai-blueprint": {
    "stars": 529,
@@ -464,10 +464,10 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "astrio-labs/forall": {
-   "stars": 492,
+   "stars": 493,
    "created_at": "2025-07-18T22:04:02Z",
    "pushed_at": "2026-11-24T09:21:21Z",
    "description": "Forall (∀) is a coding harness from Astrio that helps developers build correct software by generating spec-driven code alongside machine-checkable proofs.",
@@ -484,7 +484,7 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-24",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kaanozhan/Frame": {
    "stars": 464,
@@ -508,10 +508,10 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "dryforge-ai/dryforge-plugin": {
-   "stars": 452,
+   "stars": 453,
    "created_at": "2026-05-31T17:38:22Z",
    "pushed_at": "2026-11-29T04:29:51Z",
    "description": "Bounded-autonomy plugin harness for agents. Intent to implementation: ready, then go.",
@@ -532,7 +532,7 @@
     "topic:spec-driven"
    ],
    "first_seen": "2026-11-30",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "dsifry/metaswarm": {
    "stars": 442,
@@ -545,7 +545,7 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Klerith/fernando-skills": {
    "stars": 431,
@@ -558,7 +558,7 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "specmatic/specmatic": {
    "stars": 403,
@@ -582,7 +582,7 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "athola/claude-night-market": {
    "stars": 358,
@@ -607,7 +607,7 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Engineering4AI/awesome-spec-driven-development": {
    "stars": 333,
@@ -625,7 +625,7 @@
     "kw:\"spec-driven\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Chorus-AIDLC/Chorus": {
    "stars": 1239,
@@ -646,7 +646,7 @@
     "kw:\"AI-DLC\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ai-sdlc-framework/ai-sdlc": {
    "stars": 466,
@@ -669,12 +669,12 @@
     "kw:\"AI SDLC\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kubeshop/testkube": {
    "stars": 1685,
    "created_at": "2021-07-01T07:47:49Z",
-   "pushed_at": "2026-12-03T21:46:13Z",
+   "pushed_at": "2026-12-04T08:54:46Z",
    "description": "☸️ The Testing Platform for the agentic SDLC",
    "topics": [
     "ai",
@@ -692,12 +692,12 @@
     "kw:\"agentic SDLC\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "chainloop-dev/chainloop": {
    "stars": 624,
    "created_at": "2023-03-06T14:30:50Z",
-   "pushed_at": "2026-12-03T18:38:53Z",
+   "pushed_at": "2026-12-04T11:11:33Z",
    "description": "Agentic SDLC infrastructure. Define guardrails. Collect signals. Enforce continuously. Signed records of what your AI coding agents and CI/CD pipelines did, checked against policies as code, with the ",
    "topics": [
     "agentic-sdlc",
@@ -715,7 +715,7 @@
     "kw:\"agentic SDLC\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "pulyavin/agentic-sdlc": {
    "stars": 158,
@@ -730,10 +730,10 @@
     "new:\"agentic SDLC\""
    ],
    "first_seen": "2026-11-22",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "anthropics/skills": {
-   "stars": 204014,
+   "stars": 204229,
    "created_at": "2025-09-22T15:53:31Z",
    "pushed_at": "2026-12-03T05:36:07Z",
    "description": "Public repository for Agent Skills",
@@ -745,12 +745,12 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Shubhamsaboo/awesome-llm-apps": {
-   "stars": 146766,
+   "stars": 146836,
    "created_at": "2024-04-29T05:30:25Z",
-   "pushed_at": "2026-12-02T06:49:22Z",
+   "pushed_at": "2026-12-04T07:23:31Z",
    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "topics": [
     "agents",
@@ -762,12 +762,12 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Leonxlnx/taste-skill": {
-   "stars": 125164,
+   "stars": 125417,
    "created_at": "2026-02-19T21:44:05Z",
-   "pushed_at": "2026-11-26T23:58:12Z",
+   "pushed_at": "2026-12-04T09:53:28Z",
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "topics": [
     "agent-skills",
@@ -786,10 +786,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "tt-a1i/archify": {
-   "stars": 102924,
+   "stars": 103201,
    "created_at": "2026-04-15T05:27:37Z",
    "pushed_at": "2026-12-01T15:08:30Z",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
@@ -811,10 +811,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "OpenMontageInc/OpenMontage": {
-   "stars": 85346,
+   "stars": 85464,
    "created_at": "2026-03-29T15:23:22Z",
    "pushed_at": "2026-12-01T18:05:51Z",
    "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video produc",
@@ -834,12 +834,12 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "mvanhorn/last30days-skill": {
-   "stars": 80187,
+   "stars": 80504,
    "created_at": "2026-01-23T20:37:37Z",
-   "pushed_at": "2026-12-03T06:41:32Z",
+   "pushed_at": "2026-12-04T06:29:53Z",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "topics": [
     "agent-skills",
@@ -858,10 +858,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "blader/humanizer": {
-   "stars": 76690,
+   "stars": 76887,
    "created_at": "2026-01-18T05:30:15Z",
    "pushed_at": "2026-11-19T18:53:14Z",
    "description": "Agent skill that removes signs of AI-generated writing from text",
@@ -882,10 +882,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "K-Dense-AI/scientific-agent-skills": {
-   "stars": 59455,
+   "stars": 59524,
    "created_at": "2025-10-19T20:54:15Z",
    "pushed_at": "2026-11-30T09:18:39Z",
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biolog",
@@ -907,12 +907,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "sickn33/agentic-awesome-skills": {
-   "stars": 50793,
+   "stars": 50818,
    "created_at": "2026-01-14T17:48:09Z",
-   "pushed_at": "2026-12-02T23:35:11Z",
+   "pushed_at": "2026-12-04T08:44:38Z",
    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "topics": [
     "agent-skills",
@@ -931,10 +931,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "wshobson/agents": {
-   "stars": 43192,
+   "stars": 43211,
    "created_at": "2025-07-24T23:28:14Z",
    "pushed_at": "2026-12-02T15:11:02Z",
    "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida",
@@ -957,24 +957,24 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "vercel-labs/skills": {
-   "stars": 42197,
+   "stars": 42294,
    "created_at": "2026-01-14T21:31:18Z",
-   "pushed_at": "2026-12-03T15:42:09Z",
+   "pushed_at": "2026-12-04T04:58:31Z",
    "description": "The open agent skills tool - npx skills",
    "topics": [],
    "sources": [
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "github/awesome-copilot": {
-   "stars": 41814,
+   "stars": 41822,
    "created_at": "2025-06-11T16:57:39Z",
-   "pushed_at": "2026-12-03T08:53:53Z",
+   "pushed_at": "2026-12-04T03:42:53Z",
    "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
    "topics": [
     "agent-skills",
@@ -991,10 +991,35 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
+  },
+  "virgiliojr94/book-to-skill": {
+   "stars": 39674,
+   "created_at": "2026-05-01T02:09:39Z",
+   "pushed_at": "2026-12-03T23:53:10Z",
+   "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "book-to-skill",
+    "context-engineering",
+    "document-processing",
+    "edtech",
+    "knowledge-base",
+    "knowledge-management",
+    "llm",
+    "pdf-to-markdown"
+   ],
+   "sources": [
+    "kw:\"agent skills\"",
+    "topic:agent-skills",
+    "topic:context-engineering"
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-04"
   },
   "VoltAgent/awesome-agent-skills": {
-   "stars": 37759,
+   "stars": 37775,
    "created_at": "2025-10-28T08:55:32Z",
    "pushed_at": "2026-11-29T12:06:43Z",
    "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
@@ -1016,10 +1041,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "vercel-labs/agent-skills": {
-   "stars": 35415,
+   "stars": 35441,
    "created_at": "2025-12-08T19:10:06Z",
    "pushed_at": "2026-11-20T19:20:13Z",
    "description": "Vercel's official collection of agent skills",
@@ -1028,12 +1053,12 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "alirezarezvani/claude-skills": {
-   "stars": 30879,
+   "stars": 30898,
    "created_at": "2025-10-19T04:04:05Z",
-   "pushed_at": "2026-12-03T05:15:54Z",
+   "pushed_at": "2026-12-04T05:08:22Z",
    "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engi",
    "topics": [
     "agent-plugins",
@@ -1052,12 +1077,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "NVIDIA/SkillSpector": {
-   "stars": 28699,
+   "stars": 28751,
    "created_at": "2026-03-21T00:28:43Z",
-   "pushed_at": "2026-12-03T06:26:46Z",
+   "pushed_at": "2026-12-04T10:21:36Z",
    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills befo",
    "topics": [
     "agent-security",
@@ -1075,10 +1100,10 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "phuryn/pm-skills": {
-   "stars": 28505,
+   "stars": 28520,
    "created_at": "2026-03-01T23:33:44Z",
    "pushed_at": "2026-11-08T23:10:04Z",
    "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
@@ -1095,10 +1120,10 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "agentskills/agentskills": {
-   "stars": 27855,
+   "stars": 27869,
    "created_at": "2025-12-16T15:47:19Z",
    "pushed_at": "2026-11-04T19:47:27Z",
    "description": "Specification and documentation for Agent Skills",
@@ -1109,12 +1134,12 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "google/skills": {
-   "stars": 25537,
+   "stars": 25559,
    "created_at": "2026-03-31T19:02:20Z",
-   "pushed_at": "2026-12-03T19:09:57Z",
+   "pushed_at": "2026-12-04T10:25:52Z",
    "description": "Agent Skills for Google products and technologies",
    "topics": [
     "google",
@@ -1125,10 +1150,10 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "KKKKhazix/khazix-skills": {
-   "stars": 22783,
+   "stars": 22793,
    "created_at": "2026-04-06T07:37:02Z",
    "pushed_at": "2026-11-18T12:51:25Z",
    "description": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents",
@@ -1147,10 +1172,10 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "liyupi/ai-guide": {
-   "stars": 22639,
+   "stars": 22655,
    "created_at": "2025-02-13T05:47:46Z",
    "pushed_at": "2026-11-25T05:54:55Z",
    "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu",
@@ -1170,12 +1195,12 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "teng-lin/notebooklm-py": {
-   "stars": 20468,
+   "stars": 20475,
    "created_at": "2026-01-07T15:27:19Z",
-   "pushed_at": "2026-12-03T22:06:55Z",
+   "pushed_at": "2026-12-03T23:24:50Z",
    "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agen",
    "topics": [
     "agentic-skill",
@@ -1194,10 +1219,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "muratcankoylan/Agent-Skills-for-Context-Engineering": {
-   "stars": 18481,
+   "stars": 18483,
    "created_at": "2025-12-21T02:43:42Z",
    "pushed_at": "2026-11-27T00:05:25Z",
    "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effe",
@@ -1207,22 +1232,22 @@
     "kw:\"context engineering\""
    ],
    "first_seen": "2026-11-21",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "larksuite/cli": {
-   "stars": 18290,
+   "stars": 18303,
    "created_at": "2026-03-25T07:13:30Z",
-   "pushed_at": "2026-12-03T15:47:36Z",
+   "pushed_at": "2026-12-04T03:43:32Z",
    "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings,",
    "topics": [],
    "sources": [
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "google-labs-code/stitch-skills": {
-   "stars": 16088,
+   "stars": 16357,
    "created_at": "2026-01-16T17:17:17Z",
    "pushed_at": "2026-12-03T16:46:19Z",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude C",
@@ -1231,10 +1256,10 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-25",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "janestreet/agent_skills": {
-   "stars": 15212,
+   "stars": 15468,
    "created_at": "2026-11-03T16:50:21Z",
    "pushed_at": "2026-11-30T15:10:47Z",
    "description": "Agent skills",
@@ -1244,10 +1269,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "jakubkrehel/skills": {
-   "stars": 13424,
+   "stars": 13492,
    "created_at": "2026-07-10T08:58:36Z",
    "pushed_at": "2026-11-19T04:11:32Z",
    "description": "A collection of agent skills that help you build great interfaces.",
@@ -1256,33 +1281,10 @@
     "kw:\"agent skills\""
    ],
    "first_seen": "2026-11-18",
-   "last_matched": "2026-12-03"
-  },
-  "genspark-ai/genoffice": {
-   "stars": 13310,
-   "created_at": "2026-07-31T09:40:58Z",
-   "pushed_at": "2026-12-03T07:48:57Z",
-   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "claude-code",
-    "cli",
-    "codex",
-    "cursor",
-    "docx",
-    "excel",
-    "libreoffice-alternative",
-    "local-first"
-   ],
-   "sources": [
-    "kw:\"agent skills\""
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "wheresryan22/anatomy": {
-   "stars": 30314,
+   "stars": 30381,
    "created_at": "2026-10-08T10:12:49Z",
    "pushed_at": "2026-10-18T20:20:24Z",
    "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
@@ -1296,10 +1298,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "EL4CTEO/blender-skills": {
-   "stars": 4654,
+   "stars": 4759,
    "created_at": "2026-10-14T19:08:14Z",
    "pushed_at": "2026-12-03T20:19:19Z",
    "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
@@ -1319,22 +1321,22 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "t3dotgg/tstack": {
-   "stars": 4504,
+   "stars": 4511,
    "created_at": "2026-10-24T05:00:20Z",
-   "pushed_at": "2026-11-11T11:33:03Z",
+   "pushed_at": "2026-12-04T04:35:57Z",
    "description": "The agent skills I use every day. Works with Claude Code and Codex.",
    "topics": [],
    "sources": [
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "sybil-solutions/inference-optimisation-skill": {
-   "stars": 3193,
+   "stars": 3212,
    "created_at": "2026-11-16T18:40:04Z",
    "pushed_at": "2026-11-28T14:44:33Z",
    "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
@@ -1350,10 +1352,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-18",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "caru-ini/stack-diagram": {
-   "stars": 3101,
+   "stars": 3108,
    "created_at": "2026-11-01T05:35:12Z",
    "pushed_at": "2026-11-24T05:26:39Z",
    "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
@@ -1371,10 +1373,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "UnderleveledBuilder/awesome-short-drama-skills": {
-   "stars": 3093,
+   "stars": 3106,
    "created_at": "2026-10-13T20:35:18Z",
    "pushed_at": "2026-11-30T01:05:44Z",
    "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama ",
@@ -1394,10 +1396,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "xikhar/papercraft": {
-   "stars": 2751,
+   "stars": 2850,
    "created_at": "2026-11-21T00:29:56Z",
    "pushed_at": "2026-11-28T00:04:30Z",
    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
@@ -1406,12 +1408,12 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-25",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "erkamyaman/unslop-anything": {
-   "stars": 2624,
+   "stars": 2765,
    "created_at": "2026-11-09T19:42:33Z",
-   "pushed_at": "2026-12-03T19:24:15Z",
+   "pushed_at": "2026-12-04T10:45:33Z",
    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
    "topics": [
     "accessibility",
@@ -1429,10 +1431,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-12-01",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "andyhuo520/digital-human-koubo": {
-   "stars": 2306,
+   "stars": 2311,
    "created_at": "2026-10-26T04:34:09Z",
    "pushed_at": "2026-10-31T12:05:46Z",
    "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
@@ -1441,10 +1443,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "morganlinton/BeautifulRust": {
-   "stars": 2203,
+   "stars": 2213,
    "created_at": "2026-10-23T03:01:11Z",
    "pushed_at": "2026-11-08T17:21:11Z",
    "description": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
@@ -1464,10 +1466,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "daveebbelaar/bama": {
-   "stars": 2019,
+   "stars": 2022,
    "created_at": "2026-10-24T08:44:36Z",
    "pushed_at": "2026-11-05T13:09:56Z",
    "description": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
@@ -1488,10 +1490,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Tejashmakwana/motionmaxxing": {
-   "stars": 1976,
+   "stars": 1985,
    "created_at": "2026-10-06T18:18:49Z",
    "pushed_at": "2026-10-06T18:20:43Z",
    "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
@@ -1509,56 +1511,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
-  },
-  "juliobsz/skills": {
-   "stars": 1729,
-   "created_at": "2026-10-12T00:07:32Z",
-   "pushed_at": "2026-11-30T03:52:49Z",
-   "description": "An agent skill that builds award-caliber websites from one line",
-   "topics": [
-    "agent-skills",
-    "astro",
-    "awwwards",
-    "claude-code",
-    "claude-skills",
-    "codex",
-    "creative-coding",
-    "frontend",
-    "gsap",
-    "nextjs"
-   ],
-   "sources": [
-    "new:\"agent skills\""
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
-  },
-  "alexgaoth/awesome-reverse-engineered": {
-   "stars": 1722,
-   "created_at": "2026-10-11T17:30:10Z",
-   "pushed_at": "2026-12-03T07:35:11Z",
-   "description": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server,",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "awesome",
-    "awesome-list",
-    "claude-code",
-    "decompilation",
-    "file-formats",
-    "game-decompilation",
-    "game-preservation",
-    "hacktoberfest"
-   ],
-   "sources": [
-    "new:\"agent skills\""
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kubai087/kubai-icons": {
-   "stars": 1721,
+   "stars": 1746,
    "created_at": "2026-11-03T09:52:39Z",
    "pushed_at": "2026-12-03T11:50:33Z",
    "description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse th",
@@ -1578,10 +1534,56 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
+  },
+  "juliobsz/skills": {
+   "stars": 1745,
+   "created_at": "2026-10-12T00:07:32Z",
+   "pushed_at": "2026-11-30T03:52:49Z",
+   "description": "An agent skill that builds award-caliber websites from one line",
+   "topics": [
+    "agent-skills",
+    "astro",
+    "awwwards",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "creative-coding",
+    "frontend",
+    "gsap",
+    "nextjs"
+   ],
+   "sources": [
+    "new:\"agent skills\""
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-04"
+  },
+  "alexgaoth/awesome-reverse-engineered": {
+   "stars": 1733,
+   "created_at": "2026-10-11T17:30:10Z",
+   "pushed_at": "2026-12-03T07:35:11Z",
+   "description": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server,",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "awesome",
+    "awesome-list",
+    "claude-code",
+    "decompilation",
+    "file-formats",
+    "game-decompilation",
+    "game-preservation",
+    "hacktoberfest"
+   ],
+   "sources": [
+    "new:\"agent skills\""
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-04"
   },
   "danielwh2/sprite-stacking": {
-   "stars": 1425,
+   "stars": 1442,
    "created_at": "2026-11-20T14:32:43Z",
    "pushed_at": "2026-11-28T19:43:57Z",
    "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
@@ -1600,10 +1602,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-24",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Moh4696/cinematic-skill": {
-   "stars": 1317,
+   "stars": 1371,
    "created_at": "2026-11-09T07:58:11Z",
    "pushed_at": "2026-11-09T15:35:12Z",
    "description": "Agent skill for narrated cinematic films built entirely from code.",
@@ -1621,10 +1623,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-17",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "konlu/story-studio": {
-   "stars": 1305,
+   "stars": 1307,
    "created_at": "2026-10-26T09:20:06Z",
    "pushed_at": "2026-11-24T09:33:10Z",
    "description": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
@@ -1633,10 +1635,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Dodaios/ste80-humanizer": {
-   "stars": 1222,
+   "stars": 1225,
    "created_at": "2026-11-09T17:18:59Z",
    "pushed_at": "2026-11-24T17:04:48Z",
    "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
@@ -1656,10 +1658,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "mankidev/antialgorithm": {
-   "stars": 1189,
+   "stars": 1211,
    "created_at": "2026-11-14T09:48:23Z",
    "pushed_at": "2026-12-02T15:47:28Z",
    "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
@@ -1679,10 +1681,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-21",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "hujjun/mcd-saver-strategist": {
-   "stars": 1115,
+   "stars": 1114,
    "created_at": "2026-10-09T03:21:52Z",
    "pushed_at": "2026-10-19T07:58:34Z",
    "description": "麦当劳省钱点餐助手（麦门精算师）｜麦当劳优惠券组合优化 Skill：拉取麦当劳菜单与全部可用优惠券，算出最省的点餐组合，巨无霸套餐 ¥47 → ¥21.9（省 53%）。McDonalds MCP（麦当劳 MCP）coupon optimizer · McDonalds China MCP Server · Agent Skill for WorkBuddy · 麦当劳程序员创意开发大赛参赛作品",
@@ -1702,10 +1704,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "felipebasurto/unslop-ui": {
-   "stars": 1087,
+   "stars": 1093,
    "created_at": "2026-10-27T13:00:12Z",
    "pushed_at": "2026-11-25T10:30:01Z",
    "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.",
@@ -1723,10 +1725,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-20",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Leonxlnx/cook": {
-   "stars": 1033,
+   "stars": 1046,
    "created_at": "2026-10-31T21:48:38Z",
    "pushed_at": "2026-10-31T21:48:44Z",
    "description": "Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos.",
@@ -1741,10 +1743,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-16",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "dualface/ste-zh": {
-   "stars": 927,
+   "stars": 929,
    "created_at": "2026-10-05T16:45:04Z",
    "pushed_at": "2026-11-12T03:12:38Z",
    "description": "Agent skill: 按 ASD-STE100 (Simplified Technical English) 原则用中文向用户汇报结果",
@@ -1753,7 +1755,7 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "huaxialucaicaizi/ai-startup-skills": {
    "stars": 902,
@@ -1776,12 +1778,12 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "phuryn/product-engineering": {
    "stars": 876,
    "created_at": "2026-10-29T11:32:54Z",
-   "pushed_at": "2026-12-01T10:39:24Z",
+   "pushed_at": "2026-12-04T00:10:54Z",
    "description": "38 agent skills from shipping three live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
    "topics": [
     "agent-skills",
@@ -1799,10 +1801,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Moh4696/inkworks-skill": {
-   "stars": 829,
+   "stars": 842,
    "created_at": "2026-11-25T09:26:33Z",
    "pushed_at": "2026-11-25T13:53:35Z",
    "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
@@ -1818,10 +1820,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-12-02",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "wangrongding/tv-fresh": {
-   "stars": 822,
+   "stars": 824,
    "created_at": "2026-10-24T16:58:15Z",
    "pushed_at": "2026-10-25T17:33:37Z",
    "description": "tv-fresh 电视焕新：小米电视(MIUI TV)去广告/清理预装/换桌面/装代理与影视仓的 Agent Skill——免root可逆，含固件逆向实录与一键脚本",
@@ -1830,10 +1832,10 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kociden/sakurai-skill": {
-   "stars": 811,
+   "stars": 819,
    "created_at": "2026-11-12T15:54:56Z",
    "pushed_at": "2026-11-12T21:41:59Z",
    "description": "桜井政博のゲーム作るには 全本編257本の字幕から作ったゲーム制作の Agent Skill（非公式・日本語）",
@@ -1847,12 +1849,12 @@
     "new:\"agent skills\""
    ],
    "first_seen": "2026-11-29",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "career-ops-hq/career-ops": {
-   "stars": 86357,
+   "stars": 86439,
    "created_at": "2026-04-04T18:21:18Z",
-   "pushed_at": "2026-12-03T17:55:59Z",
+   "pushed_at": "2026-12-04T11:33:15Z",
    "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat",
    "topics": [
     "agent-skills",
@@ -1872,12 +1874,12 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "anthropics/claude-plugins-official": {
-   "stars": 49076,
+   "stars": 49119,
    "created_at": "2025-11-20T18:36:20Z",
-   "pushed_at": "2026-12-03T20:50:22Z",
+   "pushed_at": "2026-12-04T07:33:02Z",
    "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
    "topics": [
     "claude-code",
@@ -1888,12 +1890,12 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "jarrodwatts/claude-hud": {
    "stars": 29353,
    "created_at": "2026-01-02T01:35:07Z",
-   "pushed_at": "2026-12-03T16:33:38Z",
+   "pushed_at": "2026-12-04T01:43:08Z",
    "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
    "topics": [
     "anthropic",
@@ -1908,12 +1910,12 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "OthmanAdi/planning-with-files": {
-   "stars": 28350,
+   "stars": 28356,
    "created_at": "2026-01-03T07:37:28Z",
-   "pushed_at": "2026-12-03T20:53:50Z",
+   "pushed_at": "2026-12-04T10:06:12Z",
    "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, determi",
    "topics": [
     "agent-skills",
@@ -1933,12 +1935,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "wasp-lang/open-saas": {
-   "stars": 16534,
+   "stars": 16537,
    "created_at": "2023-12-01T13:54:36Z",
-   "pushed_at": "2026-12-03T12:15:23Z",
+   "pushed_at": "2026-12-04T10:15:13Z",
    "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadc",
    "topics": [
     "ai",
@@ -1956,10 +1958,10 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "internet-court/internet-court-skill": {
-   "stars": 7239,
+   "stars": 7241,
    "created_at": "2026-06-16T13:20:01Z",
    "pushed_at": "2026-11-24T13:40:11Z",
    "description": "The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code ",
@@ -1979,10 +1981,10 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "soumatheusgomes/vibe-coding-toolkit": {
-   "stars": 2610,
+   "stars": 2613,
    "created_at": "2026-08-14T23:41:31Z",
    "pushed_at": "2026-11-08T17:34:10Z",
    "description": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
@@ -1998,10 +2000,10 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "OpenOSINT/OpenOSINT": {
-   "stars": 2058,
+   "stars": 2059,
    "created_at": "2026-05-06T11:12:42Z",
    "pushed_at": "2026-11-27T17:40:40Z",
    "description": "Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.",
@@ -2022,12 +2024,12 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "quemsah/awesome-claude-plugins": {
-   "stars": 1730,
+   "stars": 1734,
    "created_at": "2025-10-30T19:07:37Z",
-   "pushed_at": "2026-12-03T06:32:10Z",
+   "pushed_at": "2026-12-04T06:57:10Z",
    "description": "Automated index of Claude Code plugins and adoption metrics across GitHub repositories, powered by a Node.js/TypeScript crawler",
    "topics": [
     "awesome-list",
@@ -2041,7 +2043,7 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "obra/superpowers-marketplace": {
    "stars": 1347,
@@ -2053,24 +2055,24 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "fivetaku/gptaku_plugins": {
-   "stars": 1342,
+   "stars": 1343,
    "created_at": "2026-02-21T08:08:16Z",
-   "pushed_at": "2026-11-30T00:56:13Z",
+   "pushed_at": "2026-12-04T05:07:33Z",
    "description": "A Claude Code plugin marketplace for people who want to become AI Native",
    "topics": [],
    "sources": [
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "erkamyaman/safe-anything": {
-   "stars": 991,
+   "stars": 993,
    "created_at": "2026-11-22T16:44:10Z",
-   "pushed_at": "2026-12-03T20:00:35Z",
+   "pushed_at": "2026-12-04T07:43:47Z",
    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rus",
    "topics": [
     "ai-agents",
@@ -2089,7 +2091,7 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-30",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "hex/claude-council": {
    "stars": 972,
@@ -2112,7 +2114,7 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "hashicorp/agent-skills": {
    "stars": 949,
@@ -2126,12 +2128,12 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "quant-sentiment-ai/claude-equity-research": {
    "stars": 774,
    "created_at": "2025-09-09T23:26:25Z",
-   "pushed_at": "2026-12-03T03:55:35Z",
+   "pushed_at": "2026-12-04T05:18:43Z",
    "description": "🔌 Claude Code Plugin for institutional-grade equity research.   Install with /plugin marketplace add. Generates professional   buy/sell recommendations with comprehensive fundamental   analysis, techn",
    "topics": [
     "ai-powered",
@@ -2149,12 +2151,12 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Sunghwan0112/spritecast": {
-   "stars": 624,
+   "stars": 625,
    "created_at": "2026-11-03T21:16:10Z",
-   "pushed_at": "2026-12-03T19:02:02Z",
+   "pushed_at": "2026-12-04T00:52:48Z",
    "description": "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
    "topics": [
     "agent-skills",
@@ -2173,12 +2175,12 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-17",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "oliver-kriska/claude-elixir-phoenix": {
    "stars": 580,
    "created_at": "2026-02-12T10:09:18Z",
-   "pushed_at": "2026-11-30T14:57:33Z",
+   "pushed_at": "2026-12-04T08:09:08Z",
    "description": "Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integration. Plan features with parallel research agents, execute with automatic verifica",
    "topics": [
     "ai-agents",
@@ -2196,7 +2198,7 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "yuting0624/antigravity-for-claude-code": {
    "stars": 560,
@@ -2219,7 +2221,7 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Piebald-AI/claude-code-lsps": {
    "stars": 520,
@@ -2236,10 +2238,10 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "danjdewhurst/story-skills": {
-   "stars": 480,
+   "stars": 482,
    "created_at": "2026-02-12T21:30:02Z",
    "pushed_at": "2026-12-01T14:49:38Z",
    "description": "Agent Skills for end-to-end story writing in markdown, packaged as Codex and Claude Code plugins.",
@@ -2259,10 +2261,10 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "GRCEngClub/claude-grc-engineering": {
-   "stars": 450,
+   "stars": 449,
    "created_at": "2025-12-26T16:31:07Z",
    "pushed_at": "2026-11-29T21:46:11Z",
    "description": "Open-source GRC toolkit from the GRC Engineering Club. Claude Code plugins for evidence collection, SCF crosswalks, multi-framework gap reports, OSCAL workflows.",
@@ -2282,10 +2284,10 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "iamumeransari/claude-show-your-work": {
-   "stars": 332,
+   "stars": 333,
    "created_at": "2026-10-08T11:57:55Z",
    "pushed_at": "2026-11-24T09:08:33Z",
    "description": "Claude Code plugin to see, review and iterate on your agent's work without leaving the terminal: show images, play videos, and run visual QA with Playwright recordings and before/after comparisons ins",
@@ -2306,10 +2308,10 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "makevoid/claude-make-an-anime": {
-   "stars": 316,
+   "stars": 317,
    "created_at": "2026-11-04T02:25:54Z",
    "pushed_at": "2026-11-08T15:21:34Z",
    "description": "A Claude Code plugin that turns a story into a finished anime",
@@ -2319,10 +2321,10 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-18",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "xai-org/grok-build-plugin-cc": {
-   "stars": 305,
+   "stars": 306,
    "created_at": "2026-07-10T21:24:10Z",
    "pushed_at": "2026-11-07T23:43:47Z",
    "description": "Claude Code plugin that delegates reviews, rescue tasks, and session transfer to the Grok Build CLI",
@@ -2331,7 +2333,7 @@
     "kw:\"claude code plugin\""
    ],
    "first_seen": "2026-11-30",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "DaydayupV/claude-foreman": {
    "stars": 267,
@@ -2343,7 +2345,7 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ccarter01011/traxagent-claude-plugin": {
    "stars": 250,
@@ -2366,12 +2368,12 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-21",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "localixai/plugins": {
    "stars": 186,
    "created_at": "2026-10-25T01:40:43Z",
-   "pushed_at": "2026-12-03T21:34:38Z",
+   "pushed_at": "2026-12-04T09:03:47Z",
    "description": "Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.",
    "topics": [
     "agentic-coding",
@@ -2388,11 +2390,11 @@
    "sources": [
     "new:\"claude code plugin\""
    ],
-   "first_seen": "2026-12-03",
-   "last_matched": "2026-12-03"
+   "first_seen": "2026-12-04",
+   "last_matched": "2026-12-04"
   },
   "marekkirejczyk/skills": {
-   "stars": 177,
+   "stars": 180,
    "created_at": "2026-10-19T08:08:47Z",
    "pushed_at": "2026-11-30T14:36:00Z",
    "description": "Agent skills: repo-presentation turns a codebase into an onboarding slide deck. Installable as a Claude Code plugin or with npx skills.",
@@ -2401,7 +2403,7 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-27",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "dmitribogatenkov/briefproof": {
    "stars": 127,
@@ -2413,24 +2415,12 @@
     "new:\"claude code plugin\""
    ],
    "first_seen": "2026-11-22",
-   "last_matched": "2026-12-03"
-  },
-  "obie/auto-handoff": {
-   "stars": 106,
-   "created_at": "2026-10-04T14:53:27Z",
-   "pushed_at": "2026-10-20T21:48:53Z",
-   "description": "Claude Code plugin that writes a handoff document before an idle session's prompt cache goes cold",
-   "topics": [],
-   "sources": [
-    "new:\"claude code plugin\""
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ai-boost/awesome-prompts": {
-   "stars": 9380,
+   "stars": 9381,
    "created_at": "2024-01-19T15:15:10Z",
-   "pushed_at": "2026-12-03T08:33:12Z",
+   "pushed_at": "2026-12-04T08:33:11Z",
    "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
    "topics": [
     "agents",
@@ -2448,10 +2438,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Windy3f3f3f3f/how-claude-code-works": {
-   "stars": 3861,
+   "stars": 3866,
    "created_at": "2026-03-31T12:25:40Z",
    "pushed_at": "2026-11-29T23:42:53Z",
    "description": "Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
@@ -2471,24 +2461,24 @@
     "kw:\"context engineering\""
    ],
    "first_seen": "2026-11-30",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Datus-ai/Datus-agent": {
    "stars": 1960,
    "created_at": "2025-07-04T15:43:40Z",
-   "pushed_at": "2026-12-03T14:01:10Z",
+   "pushed_at": "2026-12-04T05:09:52Z",
    "description": "The Future of Data Engineering — A CLI SQL client for the modern data stack, enabling AI-native context engineering for data.",
    "topics": [],
    "sources": [
     "kw:\"context engineering\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "repoprompt/repoprompt-ce": {
    "stars": 1004,
    "created_at": "2026-05-12T19:44:16Z",
-   "pushed_at": "2026-12-03T21:21:41Z",
+   "pushed_at": "2026-12-04T11:26:40Z",
    "description": "Community edition of RepoPrompt: a native macOS context engineering app for AI coding agents, with an MCP CLI.",
    "topics": [
     "ai-agents",
@@ -2505,12 +2495,12 @@
     "kw:\"context engineering\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ai-driven-dev/framework": {
-   "stars": 597,
+   "stars": 598,
    "created_at": "2026-02-06T20:59:32Z",
-   "pushed_at": "2026-12-03T21:38:26Z",
+   "pushed_at": "2026-12-04T06:57:01Z",
    "description": "Marketplace Framework AI-Driven Dev : Context Engineering, Plugins, Agents, Skills, Hooks, Templates, SDLC",
    "topics": [
     "agent",
@@ -2528,10 +2518,10 @@
     "kw:\"context engineering\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "DEEP-JLU/Awesome-Graph-Engineering": {
-   "stars": 433,
+   "stars": 434,
    "created_at": "2026-08-20T09:51:28Z",
    "pushed_at": "2026-11-20T07:55:22Z",
    "description": "A Survey on Ontology Engineering, Graph Engineering, Loop Engineering, Harness Engineering, Context Engineering and Prompt Engineering",
@@ -2546,7 +2536,7 @@
     "kw:\"context engineering\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "qf-studio/navigator": {
    "stars": 358,
@@ -2569,35 +2559,12 @@
     "kw:\"context engineering\""
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
-  },
-  "Sev7eEn7/dsh-sieve": {
-   "stars": 114,
-   "created_at": "2026-10-04T12:30:42Z",
-   "pushed_at": "2026-11-01T03:34:19Z",
-   "description": "dsh-sieve: context engineering & token optimization plugin for DeepSeek Harness (DSH) — tool output filtering, context pruning, progressive skill disclosure. 36% smaller payload in offline replay. DSH",
-   "topics": [
-    "agent-tools",
-    "ai-agent",
-    "ai-coding",
-    "coding-agent",
-    "context-engineering",
-    "context-management",
-    "context-pruning",
-    "context-window",
-    "cordis",
-    "deepseek"
-   ],
-   "sources": [
-    "new:\"context engineering\""
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ShuaiMXu/happyhands": {
    "stars": 545,
    "created_at": "2026-10-25T14:10:24Z",
-   "pushed_at": "2026-12-03T09:00:47Z",
+   "pushed_at": "2026-12-04T02:06:45Z",
    "description": "Open-source, AI-assisted UI design review for coding agents. Inspect screenshots, scope code changes and compare results in a local workbench. Alpha.",
    "topics": [
     "ai-assisted-development",
@@ -2612,10 +2579,10 @@
     "new:\"design review\" agent"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "salitronic/eda-agent": {
-   "stars": 435,
+   "stars": 440,
    "created_at": "2026-04-16T19:09:52Z",
    "pushed_at": "2026-12-03T16:02:40Z",
    "description": "Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, editing the open design in place while you watch. 560+ tools: schematic, PCB, libra",
@@ -2635,10 +2602,10 @@
     "kw:\"design review\" agent"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "mirzaaghazadeh/iphone-duo-skills": {
-   "stars": 350,
+   "stars": 354,
    "created_at": "2026-09-09T21:24:32Z",
    "pushed_at": "2026-11-25T11:42:01Z",
    "description": "Agent skills for building iOS apps on iPhone Duo, Apple's first foldable iPhone — adaptive layout, vertical bars, hinge & scenes, camera, and design review.",
@@ -2658,12 +2625,12 @@
     "kw:\"design review\" agent"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "1jehuang/jcode": {
-   "stars": 22283,
+   "stars": 22297,
    "created_at": "2026-01-05T09:43:36Z",
-   "pushed_at": "2026-12-03T16:07:24Z",
+   "pushed_at": "2026-12-04T04:32:53Z",
    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
    "topics": [
     "ai",
@@ -2681,10 +2648,10 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "stagewise-io/stagewise": {
-   "stars": 6833,
+   "stars": 6832,
    "created_at": "2025-04-26T12:43:16Z",
    "pushed_at": "2026-11-28T03:08:08Z",
    "description": "The Open Source Agentic IDE. Create and orchestrate coding agents, show app previews and run git workflows. Use your favorite models across all providers.",
@@ -2697,12 +2664,12 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Tencent/LoopForge": {
-   "stars": 6255,
+   "stars": 6314,
    "created_at": "2026-07-28T03:51:01Z",
-   "pushed_at": "2026-12-03T21:57:28Z",
+   "pushed_at": "2026-12-04T11:06:10Z",
    "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
    "topics": [
     "agent-orchestration",
@@ -2721,12 +2688,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "tuist/tuist": {
    "stars": 5871,
    "created_at": "2018-04-16T07:02:54Z",
-   "pushed_at": "2026-12-03T19:02:05Z",
+   "pushed_at": "2026-12-04T11:30:37Z",
    "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
    "topics": [
     "bazel",
@@ -2744,10 +2711,10 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "NVIDIA/skills": {
-   "stars": 4323,
+   "stars": 4331,
    "created_at": "2026-02-25T21:54:05Z",
    "pushed_at": "2026-12-03T18:41:59Z",
    "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
@@ -2767,10 +2734,10 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "lennney/stop-that-shit": {
-   "stars": 4177,
+   "stars": 4181,
    "created_at": "2026-08-11T15:31:45Z",
    "pushed_at": "2026-12-03T05:08:52Z",
    "description": "Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: stop unrequested has",
@@ -2790,12 +2757,12 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "first-fluke/oh-my-agent": {
-   "stars": 1498,
+   "stars": 1499,
    "created_at": "2026-01-30T11:29:46Z",
-   "pushed_at": "2026-12-03T22:04:30Z",
+   "pushed_at": "2026-12-04T11:25:15Z",
    "description": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",
    "topics": [
     "agent-harness",
@@ -2813,12 +2780,12 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ChesterRa/cccc": {
    "stars": 1360,
    "created_at": "2025-08-15T06:39:43Z",
-   "pushed_at": "2026-12-02T13:51:20Z",
+   "pushed_at": "2026-12-04T06:33:01Z",
    "description": "Coordinate your coding agents like a group chat — read receipts, delivery tracking, and remote ops from your phone. One pip install, zero infrastructure. A production‑minded orchestrator for 24/7 work",
    "topics": [
     "ai-agents",
@@ -2836,19 +2803,19 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Unity-Technologies/skills": {
-   "stars": 1352,
+   "stars": 1356,
    "created_at": "2026-05-05T09:18:23Z",
-   "pushed_at": "2026-12-03T21:51:53Z",
+   "pushed_at": "2026-12-03T22:49:54Z",
    "description": "A collection of reusable skills for AI coding agents — prompts, slash commands, and tools built for Unity workflows",
    "topics": [],
    "sources": [
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "lidge-ai/ima2-gen": {
    "stars": 926,
@@ -2871,7 +2838,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "DanielPan12/JobHuntBot": {
    "stars": 897,
@@ -2883,12 +2850,12 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-12-01",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "docker/skills": {
    "stars": 665,
    "created_at": "2026-03-27T13:58:50Z",
-   "pushed_at": "2026-12-03T15:25:43Z",
+   "pushed_at": "2026-12-04T10:43:41Z",
    "description": "A collection of Docker skills for AI coding agents to help them build, test, debug, and optimize containerized apps with consistent, reusable workflows.",
    "topics": [
     "agent-skills",
@@ -2906,7 +2873,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "rizqinrr/viserys-agent": {
    "stars": 565,
@@ -2923,10 +2890,10 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "mco-org/mco": {
-   "stars": 563,
+   "stars": 564,
    "created_at": "2026-02-26T07:25:48Z",
    "pushed_at": "2026-11-06T17:41:00Z",
    "description": "CLI-first orchestration for AI coding agents: run selected agents and models in parallel, compare raw answers, and coordinate review or implementation workflows.",
@@ -2946,7 +2913,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "supercli-site/xiaobai-kanban": {
    "stars": 531,
@@ -2969,7 +2936,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "cameronfreer/lean4-skills": {
    "stars": 514,
@@ -2981,12 +2948,12 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "r3bl-org/r3bl-open-core": {
    "stars": 489,
    "created_at": "2022-02-23T21:35:10Z",
-   "pushed_at": "2026-12-03T17:15:18Z",
+   "pushed_at": "2026-12-03T22:09:04Z",
    "description": "Fully async Rust TUI engine 🦀. For powering AI/LLM coding agents, Cloud/SSH workflows & interactive CLIs: non-blocking readline, inline dialogs, React/Elm-style full-screen TUI, Markdown editor, PTY m",
    "topics": [
     "ai-agents",
@@ -3004,10 +2971,10 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "guregodevo/memdoor": {
-   "stars": 447,
+   "stars": 448,
    "created_at": "2026-10-05T20:04:16Z",
    "pushed_at": "2026-12-03T21:01:53Z",
    "description": "Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.",
@@ -3028,7 +2995,7 @@
     "new:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "itmisx/deepx-code": {
    "stars": 394,
@@ -3050,7 +3017,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-17",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "cosai-oasis/project-codeguard": {
    "stars": 383,
@@ -3070,12 +3037,12 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "cocofhu/grasp": {
    "stars": 354,
    "created_at": "2026-07-24T15:27:02Z",
-   "pushed_at": "2026-12-03T22:01:41Z",
+   "pushed_at": "2026-12-04T05:05:47Z",
    "description": "Grasp helps you manage multiple projects and parallel coding agents in one visual workflow, so humans can understand faster and ship more.",
    "topics": [
     "agent",
@@ -3093,10 +3060,10 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "vercel-labs/durable-harness": {
-   "stars": 351,
+   "stars": 353,
    "created_at": "2026-10-16T04:54:47Z",
    "pushed_at": "2026-12-01T17:39:06Z",
    "description": "Durable coding-agent harnesses (Claude Code, Codex, OpenCode, Pi, fx) on a Workflow SDK World",
@@ -3115,10 +3082,10 @@
     "new:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "wellingfeng/UltraGameStudio": {
-   "stars": 350,
+   "stars": 351,
    "created_at": "2026-05-30T08:20:36Z",
    "pushed_at": "2026-11-29T12:10:54Z",
    "description": "UltraGameStudio - AI coding agent for game development: engine workflows, gameplay code, and asset generation.",
@@ -3138,7 +3105,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Mathews-Tom/armory": {
    "stars": 345,
@@ -3156,7 +3123,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "naodeng/awesome-qa-skills": {
    "stars": 334,
@@ -3179,7 +3146,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-24",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "nurettincoban/ai-prd-workflow": {
    "stars": 318,
@@ -3202,7 +3169,7 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-22",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "MicTx/spec-harness": {
    "stars": 318,
@@ -3225,12 +3192,12 @@
     "kw:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "keli-wen/cospan": {
-   "stars": 165,
+   "stars": 175,
    "created_at": "2026-11-15T18:09:13Z",
-   "pushed_at": "2026-12-03T08:46:50Z",
+   "pushed_at": "2026-12-04T05:39:42Z",
    "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
    "topics": [
     "agent-orchestration",
@@ -3247,11 +3214,11 @@
    "sources": [
     "new:\"coding agent\" workflow"
    ],
-   "first_seen": "2026-12-03",
-   "last_matched": "2026-12-03"
+   "first_seen": "2026-12-04",
+   "last_matched": "2026-12-04"
   },
   "ineedfoundmyway/planrelay": {
-   "stars": 131,
+   "stars": 132,
    "created_at": "2026-11-15T08:31:14Z",
    "pushed_at": "2026-11-21T06:10:43Z",
    "description": "Local-first plan and code review workspace built on Plannotator. Annotate, resolve blockers, track revisions, and export SHA-256-bound feedback for developer and coding-agent workflows. Includes a zer",
@@ -3269,10 +3236,10 @@
     "new:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-20",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "hao-ai-lab/vstack": {
-   "stars": 107,
+   "stars": 116,
    "created_at": "2026-11-10T02:45:20Z",
    "pushed_at": "2026-11-25T08:05:51Z",
    "description": "Formal verification workflow and skill stack for coding agents (TLA+, Z3, Apalache, TLAPS)",
@@ -3281,10 +3248,10 @@
     "new:\"coding agent\" workflow"
    ],
    "first_seen": "2026-11-26",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "zeromicro/go-zero": {
-   "stars": 33455,
+   "stars": 33458,
    "created_at": "2020-08-07T15:37:57Z",
    "pushed_at": "2026-12-03T02:40:00Z",
    "description": "A cloud-native Go microservices framework with cli tool for productivity.",
@@ -3304,12 +3271,12 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Gentleman-Programming/gentle-ai": {
-   "stars": 9749,
+   "stars": 9759,
    "created_at": "2026-02-27T23:28:01Z",
-   "pushed_at": "2026-12-03T21:52:37Z",
+   "pushed_at": "2026-12-04T00:52:01Z",
    "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, person",
    "topics": [
     "agent-skills",
@@ -3327,12 +3294,12 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Gentleman-Programming/gentle-shell": {
-   "stars": 3157,
+   "stars": 3169,
    "created_at": "2026-05-10T10:11:33Z",
-   "pushed_at": "2026-12-03T22:00:16Z",
+   "pushed_at": "2026-12-03T23:43:03Z",
    "description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Power",
    "topics": [
     "agent-harness",
@@ -3351,12 +3318,12 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "maxritter/qualitylayer": {
    "stars": 2174,
    "created_at": "2025-10-18T08:30:23Z",
-   "pushed_at": "2026-12-03T01:58:35Z",
+   "pushed_at": "2026-12-04T11:08:44Z",
    "description": "Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.",
    "topics": [
     "agent-skills",
@@ -3374,7 +3341,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "fynnfluegge/agtx": {
    "stars": 1759,
@@ -3397,10 +3364,10 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "dzhng/skills": {
-   "stars": 1534,
+   "stars": 1535,
    "created_at": "2026-07-02T10:24:16Z",
    "pushed_at": "2026-11-13T19:26:21Z",
    "description": "Reusable AI agent skills for growing software farms: explore ideas, write specs, let agents build unattended, then curate what grew — weed, prune, and review. Works with Claude Code, Codex, and other ",
@@ -3420,10 +3387,10 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "GanyuanRan/Aegis": {
-   "stars": 1462,
+   "stars": 1463,
    "created_at": "2026-04-30T17:40:49Z",
    "pushed_at": "2026-12-02T05:12:28Z",
    "description": "Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks.",
@@ -3443,7 +3410,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "lee-to/ai-factory": {
    "stars": 1172,
@@ -3460,7 +3427,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "asklokesh/loki-mode": {
    "stars": 1130,
@@ -3483,10 +3450,10 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "MageByte-Zero/spec-superflow": {
-   "stars": 922,
+   "stars": 923,
    "created_at": "2026-06-26T05:13:03Z",
    "pushed_at": "2026-12-01T22:03:12Z",
    "description": "源码级融合 OpenSpec 规划引擎 + Superpowers 执行纪律的 AI 编程工作流插件。17 平台支持，9 skills，Spec-first，契约驱动。",
@@ -3506,7 +3473,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "pullboard-dev/pullboard": {
    "stars": 853,
@@ -3529,7 +3496,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "AmazingAng/old-coder": {
    "stars": 770,
@@ -3552,7 +3519,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "gmickel/flow-next": {
    "stars": 737,
@@ -3575,10 +3542,10 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ericrisco/rsc-harness": {
-   "stars": 706,
+   "stars": 707,
    "created_at": "2026-05-31T08:00:19Z",
    "pushed_at": "2026-12-02T20:02:53Z",
    "description": "Your agent invents things because it has no memory, and can't touch your database because it has no arms. rsc is the meta-harness that gives it both, plus the trade to know the job and the reflexes to",
@@ -3598,7 +3565,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ForceInjection/OpenSpec-practise": {
    "stars": 664,
@@ -3614,7 +3581,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "eltociear/awesome-AI-driven-development": {
    "stars": 582,
@@ -3637,7 +3604,7 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "juxt/allium": {
    "stars": 548,
@@ -3654,12 +3621,12 @@
     "topic:spec-driven-development"
    ],
    "first_seen": "2026-11-28",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "rpamis/comet": {
-   "stars": 3333,
+   "stars": 3335,
    "created_at": "2026-05-14T09:22:35Z",
-   "pushed_at": "2026-12-03T15:08:04Z",
+   "pushed_at": "2026-12-04T09:51:52Z",
    "description": "Comet: agent skill harness for turning ideas into evaluated workflows",
    "topics": [
     "ai",
@@ -3676,7 +3643,7 @@
     "topic:sdd"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "lee-to/aif-handoff": {
    "stars": 314,
@@ -3697,12 +3664,12 @@
     "topic:sdd"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "morluto/rea": {
-   "stars": 488458,
+   "stars": 489050,
    "created_at": "2026-04-14T00:51:32Z",
-   "pushed_at": "2026-12-03T22:08:29Z",
+   "pushed_at": "2026-12-04T11:33:42Z",
    "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
    "topics": [
     "agent-skills",
@@ -3720,10 +3687,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "DietrichGebert/ponytail": {
-   "stars": 204268,
+   "stars": 204560,
    "created_at": "2026-06-12T00:52:37Z",
    "pushed_at": "2026-11-22T02:31:58Z",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
@@ -3744,12 +3711,12 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "garrytan/gstack": {
-   "stars": 143377,
+   "stars": 142472,
    "created_at": "2026-03-11T21:22:45Z",
-   "pushed_at": "2026-12-03T21:33:36Z",
+   "pushed_at": "2026-12-04T11:30:51Z",
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "topics": [
     "agent-skills",
@@ -3762,12 +3729,12 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-12-01",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "pbakaus/impeccable": {
-   "stars": 121511,
+   "stars": 121818,
    "created_at": "2025-11-16T01:52:04Z",
-   "pushed_at": "2026-12-03T22:00:08Z",
+   "pushed_at": "2026-12-04T09:52:01Z",
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "topics": [
     "agent-skills",
@@ -3780,12 +3747,12 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "paperclipai/paperclip": {
-   "stars": 119217,
+   "stars": 119358,
    "created_at": "2026-03-02T15:01:51Z",
-   "pushed_at": "2026-12-03T22:04:57Z",
+   "pushed_at": "2026-12-04T10:22:38Z",
    "description": "The open-source app everyone uses to manage agents at work",
    "topics": [
     "acpx",
@@ -3804,12 +3771,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "nexu-io/open-design": {
-   "stars": 110879,
+   "stars": 110984,
    "created_at": "2026-04-28T04:25:20Z",
-   "pushed_at": "2026-12-03T18:06:19Z",
+   "pushed_at": "2026-12-04T05:51:52Z",
    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
    "topics": [
     "agent-skills",
@@ -3827,12 +3794,12 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "heygen-com/hyperframes": {
-   "stars": 95323,
+   "stars": 95641,
    "created_at": "2026-03-10T01:51:06Z",
-   "pushed_at": "2026-12-03T22:08:21Z",
+   "pushed_at": "2026-12-04T11:33:45Z",
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "topics": [
     "agent-skills",
@@ -3850,10 +3817,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-23",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "cathrynlavery/diagram-design": {
-   "stars": 78530,
+   "stars": 78946,
    "created_at": "2026-04-16T18:01:16Z",
    "pushed_at": "2026-12-01T23:45:54Z",
    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
@@ -3871,10 +3838,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "coreyhaines31/marketingskills": {
-   "stars": 64201,
+   "stars": 64267,
    "created_at": "2026-01-15T19:45:23Z",
    "pushed_at": "2026-12-03T19:59:49Z",
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
@@ -3896,10 +3863,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "emilkowalski/skills": {
-   "stars": 62484,
+   "stars": 62626,
    "created_at": "2026-03-16T13:52:31Z",
    "pushed_at": "2026-12-02T15:34:18Z",
    "description": "Skills for Designers and Engineers.",
@@ -3915,12 +3882,12 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "hesreallyhim/awesome-claude-code": {
-   "stars": 59329,
+   "stars": 59361,
    "created_at": "2025-04-19T20:55:59Z",
-   "pushed_at": "2026-12-03T21:07:02Z",
+   "pushed_at": "2026-12-04T09:07:23Z",
    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliatio",
    "topics": [
     "agent-skills",
@@ -3939,12 +3906,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "alibaba/open-code-review": {
-   "stars": 58040,
+   "stars": 58172,
    "created_at": "2026-05-18T02:16:36Z",
-   "pushed_at": "2026-12-03T10:56:32Z",
+   "pushed_at": "2026-12-04T08:58:04Z",
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
    "topics": [
     "agent",
@@ -3958,10 +3925,33 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
+  },
+  "CherryHQ/cherry-studio": {
+   "stars": 54116,
+   "created_at": "2024-05-24T01:56:26Z",
+   "pushed_at": "2026-12-04T11:32:07Z",
+   "description": "Your AI workspace for models, agents, and productivity.",
+   "topics": [
+    "agent-skills",
+    "agent-workspace",
+    "agentic-workspace",
+    "ai-agents",
+    "ai-models",
+    "ai-productivity",
+    "ai-workspace",
+    "computer-use",
+    "llm",
+    "mcp"
+   ],
+   "sources": [
+    "topic:agent-skills"
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-04"
   },
   "VoltAgent/awesome-openclaw-skills": {
-   "stars": 54096,
+   "stars": 54100,
    "created_at": "2026-01-25T09:22:32Z",
    "pushed_at": "2026-11-29T11:41:24Z",
    "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
@@ -3981,35 +3971,12 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
-  },
-  "CherryHQ/cherry-studio": {
-   "stars": 54094,
-   "created_at": "2024-05-24T01:56:26Z",
-   "pushed_at": "2026-12-03T21:51:02Z",
-   "description": "Your AI workspace for models, agents, and productivity.",
-   "topics": [
-    "agent-skills",
-    "agent-workspace",
-    "agentic-workspace",
-    "ai-agents",
-    "ai-models",
-    "ai-productivity",
-    "ai-workspace",
-    "computer-use",
-    "llm",
-    "mcp"
-   ],
-   "sources": [
-    "topic:agent-skills"
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "reactive-resume/reactive-resume": {
-   "stars": 46340,
+   "stars": 46363,
    "created_at": "2020-03-25T14:08:22Z",
-   "pushed_at": "2026-12-03T18:25:41Z",
+   "pushed_at": "2026-12-03T22:11:48Z",
    "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
    "topics": [
     "agent-skills",
@@ -4027,10 +3994,10 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "alchaincyf/nuwa-skill": {
-   "stars": 39677,
+   "stars": 39721,
    "created_at": "2026-04-05T04:33:04Z",
    "pushed_at": "2026-11-21T09:57:56Z",
    "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
@@ -4051,36 +4018,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
-  },
-  "virgiliojr94/book-to-skill": {
-   "stars": 39636,
-   "created_at": "2026-05-01T02:09:39Z",
-   "pushed_at": "2026-12-03T20:06:42Z",
-   "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "book-to-skill",
-    "context-engineering",
-    "document-processing",
-    "edtech",
-    "knowledge-base",
-    "knowledge-management",
-    "llm",
-    "pdf-to-markdown"
-   ],
-   "sources": [
-    "topic:agent-skills",
-    "topic:context-engineering"
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "davila7/claude-code-templates": {
-   "stars": 34763,
+   "stars": 34781,
    "created_at": "2025-07-04T01:26:26Z",
-   "pushed_at": "2026-12-03T18:42:11Z",
+   "pushed_at": "2026-12-04T03:55:06Z",
    "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
    "topics": [
     "agent-skills",
@@ -4098,12 +4041,12 @@
     "topic:agent-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "thedotmack/claude-mem": {
-   "stars": 121582,
+   "stars": 121700,
    "created_at": "2025-08-31T20:50:03Z",
-   "pushed_at": "2026-12-03T19:26:33Z",
+   "pushed_at": "2026-12-04T02:49:40Z",
    "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla",
    "topics": [
     "ai",
@@ -4122,10 +4065,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Egonex-AI/Understand-Anything": {
-   "stars": 95325,
+   "stars": 95428,
    "created_at": "2026-03-15T02:30:51Z",
    "pushed_at": "2026-11-25T06:30:57Z",
    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI,",
@@ -4145,12 +4088,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "code-yeongyu/oh-my-openagent": {
-   "stars": 71310,
+   "stars": 71323,
    "created_at": "2025-12-03T01:40:05Z",
-   "pushed_at": "2026-12-03T14:53:04Z",
+   "pushed_at": "2026-12-04T11:20:35Z",
    "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
    "topics": [
     "ai",
@@ -4168,10 +4111,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ayghri/i-have-adhd": {
-   "stars": 63984,
+   "stars": 64146,
    "created_at": "2026-05-13T20:42:06Z",
    "pushed_at": "2026-12-01T16:31:24Z",
    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
@@ -4188,10 +4131,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "obsidianmd/obsidian-skills": {
-   "stars": 56074,
+   "stars": 56207,
    "created_at": "2026-01-02T21:45:11Z",
    "pushed_at": "2026-11-26T17:50:16Z",
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
@@ -4211,12 +4154,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "elementalsouls/Claude-BugHunter": {
-   "stars": 34355,
+   "stars": 35025,
    "created_at": "2026-05-05T11:22:32Z",
-   "pushed_at": "2026-12-03T08:56:13Z",
+   "pushed_at": "2026-12-04T11:26:10Z",
    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
    "topics": [
     "ai-security",
@@ -4234,10 +4177,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-18",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "alchaincyf/huashu-design": {
-   "stars": 31602,
+   "stars": 31641,
    "created_at": "2026-04-19T14:42:06Z",
    "pushed_at": "2026-11-23T06:13:20Z",
    "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & a",
@@ -4257,12 +4200,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "nanocoai/nanoclaw": {
-   "stars": 31210,
+   "stars": 31215,
    "created_at": "2026-01-31T15:47:22Z",
-   "pushed_at": "2026-12-03T21:47:04Z",
+   "pushed_at": "2026-12-04T06:32:09Z",
    "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to ",
    "topics": [
     "ai-agents",
@@ -4280,10 +4223,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "JimLiu/baoyu-skills": {
-   "stars": 28188,
+   "stars": 28214,
    "created_at": "2026-01-13T03:04:56Z",
    "pushed_at": "2026-11-20T05:47:41Z",
    "description": "",
@@ -4297,12 +4240,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Vincentwei1021/video-shotcraft": {
-   "stars": 24609,
+   "stars": 24770,
    "created_at": "2026-07-19T11:44:41Z",
-   "pushed_at": "2026-12-02T08:39:53Z",
+   "pushed_at": "2026-12-04T08:01:07Z",
    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) ",
    "topics": [
     "agent-skills",
@@ -4320,10 +4263,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "latent-spaces/brag": {
-   "stars": 23292,
+   "stars": 23338,
    "created_at": "2026-06-16T19:36:36Z",
    "pushed_at": "2026-11-15T17:07:46Z",
    "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
@@ -4339,10 +4282,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "yusufkaraaslan/Skill_Seekers": {
-   "stars": 15408,
+   "stars": 15412,
    "created_at": "2025-10-17T14:43:48Z",
    "pushed_at": "2026-11-27T11:31:40Z",
    "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
@@ -4362,10 +4305,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-17",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "NevaMind-AI/memU": {
-   "stars": 14660,
+   "stars": 14662,
    "created_at": "2025-07-29T01:54:40Z",
    "pushed_at": "2026-12-01T06:34:34Z",
    "description": "Personal memory across agents",
@@ -4385,12 +4328,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Jeffallan/claude-skills": {
-   "stars": 12601,
+   "stars": 12607,
    "created_at": "2025-10-20T20:27:22Z",
-   "pushed_at": "2026-12-03T19:35:02Z",
+   "pushed_at": "2026-12-04T03:51:04Z",
    "description": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
    "topics": [
     "ai-agents",
@@ -4403,10 +4346,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "SnailSploit/Claude-Red": {
-   "stars": 11879,
+   "stars": 11904,
    "created_at": "2026-03-04T05:52:35Z",
    "pushed_at": "2026-11-17T14:13:12Z",
    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a spec",
@@ -4422,10 +4365,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
-   "stars": 11082,
+   "stars": 11164,
    "created_at": "2026-08-29T23:37:01Z",
    "pushed_at": "2026-12-03T00:16:30Z",
    "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
@@ -4444,13 +4387,13 @@
    "sources": [
     "topic:claude-skills"
    ],
-   "first_seen": "2026-12-03",
-   "last_matched": "2026-12-03"
+   "first_seen": "2026-12-04",
+   "last_matched": "2026-12-04"
   },
   "anbeime/skill": {
-   "stars": 10163,
+   "stars": 10183,
    "created_at": "2026-02-02T09:12:57Z",
-   "pushed_at": "2026-12-03T02:18:30Z",
+   "pushed_at": "2026-12-04T02:14:42Z",
    "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curate",
    "topics": [
     "agent-skills",
@@ -4468,12 +4411,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kaomei/stickman-video-director": {
-   "stars": 9754,
+   "stars": 9852,
    "created_at": "2026-08-03T07:44:33Z",
-   "pushed_at": "2026-12-03T03:05:48Z",
+   "pushed_at": "2026-12-04T06:14:53Z",
    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
    "topics": [
     "agent-skills",
@@ -4491,12 +4434,12 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-27",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "zenstory-ai/oh-story-claudecode": {
-   "stars": 9125,
+   "stars": 9137,
    "created_at": "2026-04-22T16:35:39Z",
-   "pushed_at": "2026-11-29T03:25:37Z",
+   "pushed_at": "2026-12-04T09:23:27Z",
    "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
    "topics": [
     "agent-skills",
@@ -4514,10 +4457,10 @@
     "topic:claude-skills"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "lemomo-ai/lemo-opuscar": {
-   "stars": 24884,
+   "stars": 25221,
    "created_at": "2026-09-26T10:10:41Z",
    "pushed_at": "2026-11-26T09:48:06Z",
    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Le",
@@ -4537,10 +4480,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "patch-gg/pixelfx": {
-   "stars": 10918,
+   "stars": 11078,
    "created_at": "2026-10-30T06:43:25Z",
    "pushed_at": "2026-11-13T08:43:39Z",
    "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
@@ -4558,10 +4501,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "tigerless-labs/autoharness": {
-   "stars": 10484,
+   "stars": 10487,
    "created_at": "2026-06-09T21:05:42Z",
    "pushed_at": "2026-12-03T16:08:33Z",
    "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
@@ -4576,12 +4519,12 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "rehan-remade/universal-modder": {
-   "stars": 10020,
+   "stars": 10032,
    "created_at": "2026-09-30T05:00:35Z",
-   "pushed_at": "2026-12-03T18:28:11Z",
+   "pushed_at": "2026-12-04T06:28:42Z",
    "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
    "topics": [
     "age-of-empires",
@@ -4599,10 +4542,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "haydenschmitty/floorplan": {
-   "stars": 7541,
+   "stars": 7570,
    "created_at": "2026-10-27T12:03:01Z",
    "pushed_at": "2026-11-16T16:57:59Z",
    "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
@@ -4622,10 +4565,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "EL4CTEO/fast-anything": {
-   "stars": 5748,
+   "stars": 6226,
    "created_at": "2026-11-21T14:40:27Z",
    "pushed_at": "2026-12-03T19:47:49Z",
    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#",
@@ -4645,10 +4588,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-23",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Manavarya09/design-extract": {
-   "stars": 5265,
+   "stars": 5271,
    "created_at": "2026-04-15T10:11:22Z",
    "pushed_at": "2026-12-02T07:23:35Z",
    "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Comp",
@@ -4668,12 +4611,12 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "zenbu-labs/terminal-browser": {
-   "stars": 5180,
+   "stars": 5187,
    "created_at": "2026-07-06T16:31:11Z",
-   "pushed_at": "2026-12-03T21:22:56Z",
+   "pushed_at": "2026-12-04T06:09:17Z",
    "description": "A real browser inside your terminal",
    "topics": [
     "browser",
@@ -4691,12 +4634,12 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "nyldn/claude-octopus": {
-   "stars": 4535,
+   "stars": 4537,
    "created_at": "2026-01-15T08:49:38Z",
-   "pushed_at": "2026-12-03T21:37:13Z",
+   "pushed_at": "2026-12-04T11:32:36Z",
    "description": "Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship.",
    "topics": [
     "ai-agents",
@@ -4714,10 +4657,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "nowork-studio/notfair-plugin": {
-   "stars": 4365,
+   "stars": 4366,
    "created_at": "2026-03-27T06:39:58Z",
    "pushed_at": "2026-12-01T18:31:56Z",
    "description": "Open-source SEO, GEO, and marketing skills for AI agents.",
@@ -4737,10 +4680,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "zilliztech/memsearch": {
-   "stars": 2990,
+   "stars": 2995,
    "created_at": "2026-02-09T02:29:16Z",
    "pushed_at": "2026-12-03T11:24:13Z",
    "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
@@ -4760,10 +4703,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "wondelai/skills": {
-   "stars": 2857,
+   "stars": 2884,
    "created_at": "2026-01-29T13:54:15Z",
    "pushed_at": "2026-11-30T18:38:27Z",
    "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
@@ -4783,10 +4726,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "cbrock84/headcount": {
-   "stars": 2588,
+   "stars": 2589,
    "created_at": "2026-08-28T18:03:04Z",
    "pushed_at": "2026-12-01T00:50:02Z",
    "description": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and Chat",
@@ -4805,12 +4748,12 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-29",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "tractorjuice/arc-kit": {
    "stars": 2293,
    "created_at": "2025-10-14T10:25:11Z",
-   "pushed_at": "2026-12-03T16:28:06Z",
+   "pushed_at": "2026-12-04T11:33:10Z",
    "description": "Enterprise architecture governance for Claude Code and other AI coding assistants. 76 commands draft requirements, business cases and design reviews.",
    "topics": [
     "ai-agents",
@@ -4828,10 +4771,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-20",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kenryu42/cc-safety-net": {
-   "stars": 2166,
+   "stars": 2169,
    "created_at": "2025-12-25T17:52:57Z",
    "pushed_at": "2026-12-03T11:02:07Z",
    "description": "A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool call runs. Supports Amp Code, Antigravity ",
@@ -4851,7 +4794,30 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
+  },
+  "EricJujianZou/rederive": {
+   "stars": 2143,
+   "created_at": "2026-10-19T03:05:36Z",
+   "pushed_at": "2026-11-19T16:36:37Z",
+   "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. I",
+   "topics": [
+    "agent-skills",
+    "ai-generated-code",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "code-comprehension",
+    "interview-prep",
+    "learning",
+    "onboarding",
+    "socratic-method"
+   ],
+   "sources": [
+    "topic:claude-code-plugin"
+   ],
+   "first_seen": "2026-11-21",
+   "last_matched": "2026-12-04"
   },
   "composio-community/awesome-claude-plugins": {
    "stars": 2014,
@@ -4874,30 +4840,7 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
-  },
-  "EricJujianZou/rederive": {
-   "stars": 1992,
-   "created_at": "2026-10-19T03:05:36Z",
-   "pushed_at": "2026-11-19T16:36:37Z",
-   "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. I",
-   "topics": [
-    "agent-skills",
-    "ai-generated-code",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-skills",
-    "code-comprehension",
-    "interview-prep",
-    "learning",
-    "onboarding",
-    "socratic-method"
-   ],
-   "sources": [
-    "topic:claude-code-plugin"
-   ],
-   "first_seen": "2026-11-21",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "timescale/pg-aiguide": {
    "stars": 1892,
@@ -4920,10 +4863,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "devcelio/resume-template": {
-   "stars": 1792,
+   "stars": 1793,
    "created_at": "2025-08-14T19:19:13Z",
    "pushed_at": "2026-12-01T22:28:37Z",
    "description": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes.",
@@ -4943,7 +4886,7 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-12-02",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "activeloopai/hivemind": {
    "stars": 1664,
@@ -4966,10 +4909,10 @@
     "topic:claude-code-plugin"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Snailclimb/JavaGuide": {
-   "stars": 159778,
+   "stars": 159787,
    "created_at": "2018-05-07T13:27:00Z",
    "pushed_at": "2026-11-27T13:17:09Z",
    "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
@@ -4989,12 +4932,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "infiniflow/ragflow": {
-   "stars": 95113,
+   "stars": 95163,
    "created_at": "2023-12-12T06:13:13Z",
-   "pushed_at": "2026-12-03T13:15:23Z",
+   "pushed_at": "2026-12-04T11:08:50Z",
    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "topics": [
     "agent-harness",
@@ -5012,12 +4955,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "headroomlabs-ai/headroom": {
-   "stars": 81454,
+   "stars": 81481,
    "created_at": "2026-01-07T19:58:51Z",
-   "pushed_at": "2026-12-03T18:40:33Z",
+   "pushed_at": "2026-12-04T11:30:13Z",
    "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
    "topics": [
     "agent",
@@ -5035,12 +4978,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "shanraisshan/claude-code-best-practice": {
-   "stars": 69636,
+   "stars": 69653,
    "created_at": "2025-10-31T14:15:28Z",
-   "pushed_at": "2026-12-03T06:34:27Z",
+   "pushed_at": "2026-12-04T06:33:36Z",
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
    "topics": [
     "agentic-ai",
@@ -5060,10 +5003,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "bojieli/ai-agent-book": {
-   "stars": 60706,
+   "stars": 60771,
    "created_at": "2025-09-09T02:41:44Z",
    "pushed_at": "2026-12-01T12:04:01Z",
    "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
@@ -5083,12 +5026,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-22",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "VectifyAI/PageIndex": {
-   "stars": 40880,
+   "stars": 40882,
    "created_at": "2025-04-01T10:53:54Z",
-   "pushed_at": "2026-12-03T14:21:18Z",
+   "pushed_at": "2026-12-04T07:17:42Z",
    "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
    "topics": [
     "agentic-ai",
@@ -5106,12 +5049,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "topoteretes/cognee": {
-   "stars": 33828,
+   "stars": 33831,
    "created_at": "2023-08-16T16:16:33Z",
-   "pushed_at": "2026-12-03T22:01:38Z",
+   "pushed_at": "2026-12-04T08:15:24Z",
    "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free",
    "topics": [
     "agent-memory",
@@ -5129,12 +5072,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "deepset-ai/haystack": {
-   "stars": 27164,
+   "stars": 27170,
    "created_at": "2019-11-14T09:05:28Z",
-   "pushed_at": "2026-12-03T15:13:48Z",
+   "pushed_at": "2026-12-04T09:33:38Z",
    "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, m",
    "topics": [
     "agent-framework",
@@ -5152,12 +5095,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Canner/WrenAI": {
-   "stars": 18472,
+   "stars": 18477,
    "created_at": "2024-03-13T06:18:20Z",
-   "pushed_at": "2026-12-03T09:29:17Z",
+   "pushed_at": "2026-12-04T11:24:38Z",
    "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data s",
    "topics": [
     "ai-agents",
@@ -5175,10 +5118,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "semantica-agi/semantica": {
-   "stars": 14947,
+   "stars": 14958,
    "created_at": "2025-06-25T10:41:00Z",
    "pushed_at": "2026-11-30T09:14:16Z",
    "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI ",
@@ -5198,10 +5141,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "cocoindex-io/cocoindex": {
-   "stars": 11990,
+   "stars": 11989,
    "created_at": "2025-03-03T23:03:09Z",
    "pushed_at": "2026-11-30T13:17:07Z",
    "description": "Incremental engine for long horizon agents 🌟 Star if you like it!",
@@ -5221,10 +5164,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "trailhq/Trail-Code": {
-   "stars": 11597,
+   "stars": 11610,
    "created_at": "2026-07-03T13:44:21Z",
    "pushed_at": "2026-12-03T06:05:48Z",
    "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
@@ -5244,12 +5187,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "alibaba/spring-ai-alibaba": {
-   "stars": 11213,
+   "stars": 11220,
    "created_at": "2024-09-09T01:35:50Z",
-   "pushed_at": "2026-12-03T02:25:05Z",
+   "pushed_at": "2026-12-04T10:35:32Z",
    "description": "Agentic AI Framework for Java Developers",
    "topics": [
     "agentic",
@@ -5266,12 +5209,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-27",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "plastic-labs/honcho": {
-   "stars": 8387,
+   "stars": 8389,
    "created_at": "2023-09-10T21:29:54Z",
-   "pushed_at": "2026-12-03T22:07:42Z",
+   "pushed_at": "2026-12-03T22:20:46Z",
    "description": " Memory library for building stateful agents",
    "topics": [
     "agent-memory",
@@ -5289,12 +5232,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "loopx-project/loopx": {
-   "stars": 6795,
+   "stars": 6800,
    "created_at": "2026-05-31T14:58:56Z",
-   "pushed_at": "2026-12-03T21:53:50Z",
+   "pushed_at": "2026-12-04T11:18:36Z",
    "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
    "topics": [
     "agent-control-plane",
@@ -5312,10 +5255,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-15",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "deusyu/harness-engineering": {
-   "stars": 6339,
+   "stars": 6342,
    "created_at": "2026-03-23T16:35:38Z",
    "pushed_at": "2026-11-23T10:07:12Z",
    "description": "Harness Engineering（驭缰工程）中文学习档案：概念笔记、一手翻译与实践记录 · Chinese study archive",
@@ -5332,12 +5275,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-23",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ai-boost/awesome-harness-engineering": {
-   "stars": 5299,
+   "stars": 5300,
    "created_at": "2026-03-29T15:39:49Z",
-   "pushed_at": "2026-12-03T09:11:52Z",
+   "pushed_at": "2026-12-04T09:13:52Z",
    "description": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.",
    "topics": [
     "agent-harness",
@@ -5354,12 +5297,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "microsoft/apm": {
-   "stars": 4515,
+   "stars": 4522,
    "created_at": "2025-09-18T13:45:22Z",
-   "pushed_at": "2026-12-03T21:58:03Z",
+   "pushed_at": "2026-12-04T05:13:39Z",
    "description": "Agent Package Manager",
    "topics": [
     "ai-agents",
@@ -5374,12 +5317,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "pipeshub-ai/pipeshub-ai": {
-   "stars": 4182,
+   "stars": 4183,
    "created_at": "2025-03-06T18:51:10Z",
-   "pushed_at": "2026-12-03T22:05:28Z",
+   "pushed_at": "2026-12-04T11:13:50Z",
    "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people a",
    "topics": [
     "agentic-rag",
@@ -5397,12 +5340,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "yvgude/lean-ctx": {
-   "stars": 3973,
+   "stars": 3974,
    "created_at": "2026-03-23T19:48:59Z",
-   "pushed_at": "2026-12-03T13:22:55Z",
+   "pushed_at": "2026-12-04T10:26:25Z",
    "description": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and su",
    "topics": [
     "agentic-coding",
@@ -5421,10 +5364,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "foryourhealth111-pixel/Vibe-Skills": {
-   "stars": 3858,
+   "stars": 3857,
    "created_at": "2026-02-22T13:51:44Z",
    "pushed_at": "2026-11-09T07:33:42Z",
    "description": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
@@ -5445,10 +5388,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "alexgreensh/token-optimizer": {
-   "stars": 3239,
+   "stars": 3249,
    "created_at": "2026-02-26T17:29:10Z",
    "pushed_at": "2026-12-03T07:57:38Z",
    "description": "Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay. ",
@@ -5468,12 +5411,12 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "aoci-spec/aoci-code": {
-   "stars": 3191,
+   "stars": 3206,
    "created_at": "2026-08-08T11:33:08Z",
-   "pushed_at": "2026-12-03T21:42:03Z",
+   "pushed_at": "2026-12-04T05:55:59Z",
    "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code k",
    "topics": [
     "agent-memory",
@@ -5491,10 +5434,10 @@
     "topic:context-engineering"
    ],
    "first_seen": "2026-11-20",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "rtk-ai/rtk": {
-   "stars": 88703,
+   "stars": 88755,
    "created_at": "2026-01-22T16:54:16Z",
    "pushed_at": "2026-12-02T20:23:23Z",
    "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
@@ -5514,12 +5457,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Yeachan-Heo/oh-my-claudecode": {
-   "stars": 41186,
+   "stars": 41201,
    "created_at": "2026-01-09T03:36:29Z",
-   "pushed_at": "2026-12-03T19:09:55Z",
+   "pushed_at": "2026-12-04T08:32:02Z",
    "description": "Teams-first Multi-agent orchestration for Claude Code",
    "topics": [
     "agentic-coding",
@@ -5537,10 +5480,10 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "HKUDS/DeepCode": {
-   "stars": 16890,
+   "stars": 16889,
    "created_at": "2025-05-14T05:23:02Z",
    "pushed_at": "2026-12-03T17:24:37Z",
    "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
@@ -5553,12 +5496,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "OrchestratorInc/agent-orchestrator": {
-   "stars": 15426,
+   "stars": 15446,
    "created_at": "2026-02-13T09:52:36Z",
-   "pushed_at": "2026-12-03T21:57:06Z",
+   "pushed_at": "2026-12-04T11:19:56Z",
    "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
    "topics": [
     "agent-fleet",
@@ -5576,10 +5519,10 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "jnMetaCode/superpowers-zh": {
-   "stars": 8661,
+   "stars": 8664,
    "created_at": "2026-03-20T00:12:39Z",
    "pushed_at": "2026-12-01T07:03:39Z",
    "description": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
@@ -5599,10 +5542,10 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "microsoft/TokenEconomizer": {
-   "stars": 8342,
+   "stars": 8358,
    "created_at": "2026-10-13T04:16:50Z",
    "pushed_at": "2026-12-01T06:30:32Z",
    "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
@@ -5622,10 +5565,10 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "FlorianBruniaux/claude-code-ultimate-guide": {
-   "stars": 7609,
+   "stars": 7612,
    "created_at": "2026-01-09T13:42:10Z",
    "pushed_at": "2026-12-02T14:26:33Z",
    "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
@@ -5645,12 +5588,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "marionettejs/marionette": {
    "stars": 7049,
    "created_at": "2011-12-12T16:36:09Z",
-   "pushed_at": "2026-12-03T13:43:21Z",
+   "pushed_at": "2026-12-04T09:09:49Z",
    "description": "A JavaScript library for structured interfaces, with explicit ownership and lifecycle. Built for agent-led development. Canonical Marionette repository; v4 history is preserved on the v4 branch.",
    "topics": [
     "agent-friendly",
@@ -5668,12 +5611,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "weave-os/router": {
-   "stars": 5694,
+   "stars": 5696,
    "created_at": "2026-04-27T17:56:27Z",
-   "pushed_at": "2026-12-03T22:00:59Z",
+   "pushed_at": "2026-12-04T08:08:57Z",
    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
    "topics": [
     "agentic-coding",
@@ -5688,12 +5631,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "wesammustafa/Claude-Code-Quest": {
    "stars": 3743,
    "created_at": "2025-08-17T14:45:39Z",
-   "pushed_at": "2026-12-03T20:37:00Z",
+   "pushed_at": "2026-12-04T10:48:53Z",
    "description": "Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact cited to its source. Independent community guide.",
    "topics": [
     "agent-skills",
@@ -5711,7 +5654,7 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "dnote/dnote": {
    "stars": 3106,
@@ -5733,7 +5676,7 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-29",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials": {
    "stars": 2954,
@@ -5757,7 +5700,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "teaql/teaql-agent-kit": {
    "stars": 2823,
@@ -5780,12 +5723,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "NeuralNomadsAI/CodeNomad": {
    "stars": 2683,
    "created_at": "2025-11-01T23:29:24Z",
-   "pushed_at": "2026-12-03T21:51:19Z",
+   "pushed_at": "2026-12-04T10:43:07Z",
    "description": "CodeNomad: The command center that puts AI coding on steroids.",
    "topics": [
     "agentic-coding",
@@ -5803,32 +5746,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
-  },
-  "nizos/tdd-guard": {
-   "stars": 2398,
-   "created_at": "2025-07-07T09:14:14Z",
-   "pushed_at": "2026-11-03T19:34:03Z",
-   "description": "Automated TDD enforcement for Claude Code",
-   "topics": [
-    "agentic-coding",
-    "automation",
-    "claude-code",
-    "code-quality",
-    "hooks",
-    "llm-tools",
-    "tdd"
-   ],
-   "sources": [
-    "topic:agentic-coding"
-   ],
-   "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "devswha/ovis": {
-   "stars": 2312,
+   "stars": 2323,
    "created_at": "2026-09-17T18:52:07Z",
-   "pushed_at": "2026-12-03T21:39:18Z",
+   "pushed_at": "2026-12-04T09:02:56Z",
    "description": "Ovis (formerly herdr web UI): free, open-source browser and phone client for herdr. Chat and live terminal for Claude Code, Codex and every agent pane, remote PCs over SSH, web push alerts",
    "topics": [
     "agentic-coding",
@@ -5846,12 +5769,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "AntigmaLabs/ante": {
    "stars": 2058,
    "created_at": "2025-12-23T23:42:44Z",
-   "pushed_at": "2026-12-03T18:46:05Z",
+   "pushed_at": "2026-12-04T04:23:53Z",
    "description": "Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code or Codex, with none of their dependencies or model constraints.",
    "topics": [
     "agent-harness",
@@ -5869,10 +5792,10 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-25",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "thinkwee/AgentsMeetRL": {
-   "stars": 1910,
+   "stars": 1912,
    "created_at": "2025-06-09T12:42:36Z",
    "pushed_at": "2026-11-23T07:27:36Z",
    "description": "Awesome List for Agentic RL",
@@ -5892,10 +5815,10 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Get-Concord-AI/concord-mcp": {
-   "stars": 1809,
+   "stars": 1821,
    "created_at": "2026-07-14T16:30:00Z",
    "pushed_at": "2026-11-30T11:31:06Z",
    "description": "Live messaging for coding agents",
@@ -5915,7 +5838,7 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "gi-dellav/zerostack": {
    "stars": 1765,
@@ -5938,7 +5861,7 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Paritok-official/paritok-4b-v1": {
    "stars": 1419,
@@ -5960,12 +5883,12 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "tomasz-tomczyk/crit": {
-   "stars": 1380,
+   "stars": 1384,
    "created_at": "2026-02-16T15:39:33Z",
-   "pushed_at": "2026-12-03T17:48:45Z",
+   "pushed_at": "2026-12-04T11:32:58Z",
    "description": "Review AI coding agents' plans, diffs and running apps in the browser. Local-first, works with any agent.",
    "topics": [
     "agentic-coding",
@@ -5981,10 +5904,10 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "borghei/Claude-Skills": {
-   "stars": 1272,
+   "stars": 1279,
    "created_at": "2026-01-13T16:15:31Z",
    "pushed_at": "2026-12-03T19:11:56Z",
    "description": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Install",
@@ -6004,7 +5927,7 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "DeepMyst/Mysti": {
    "stars": 1163,
@@ -6027,12 +5950,35 @@
     "topic:agentic-coding"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
+  },
+  "persiyanov/herdr-reviewr": {
+   "stars": 1044,
+   "created_at": "2026-06-26T12:50:56Z",
+   "pushed_at": "2026-11-28T06:13:32Z",
+   "description": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.",
+   "topics": [
+    "agentic-coding",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "code-review",
+    "code-review-tool",
+    "codex",
+    "coding-agents",
+    "developer-tools",
+    "diff"
+   ],
+   "sources": [
+    "topic:agentic-coding"
+   ],
+   "first_seen": "2026-11-20",
+   "last_matched": "2026-12-04"
   },
   "langgenius/dify": {
-   "stars": 162376,
+   "stars": 162409,
    "created_at": "2023-04-12T07:40:24Z",
-   "pushed_at": "2026-12-03T17:41:56Z",
+   "pushed_at": "2026-12-04T11:29:28Z",
    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb",
    "topics": [
     "agent",
@@ -6050,12 +5996,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "bytedance/deer-flow": {
-   "stars": 86103,
+   "stars": 86126,
    "created_at": "2025-05-07T02:50:19Z",
-   "pushed_at": "2026-12-03T15:15:41Z",
+   "pushed_at": "2026-12-04T05:39:51Z",
    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta",
    "topics": [
     "agent",
@@ -6073,12 +6019,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ruvnet/ruflo": {
-   "stars": 82824,
+   "stars": 82845,
    "created_at": "2025-06-02T21:24:20Z",
-   "pushed_at": "2026-12-03T12:35:44Z",
+   "pushed_at": "2026-12-04T07:26:35Z",
    "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa",
    "topics": [
     "agent-memory",
@@ -6096,10 +6042,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Mintplex-Labs/anything-llm": {
-   "stars": 68891,
+   "stars": 68902,
    "created_at": "2023-06-04T02:29:14Z",
    "pushed_at": "2026-11-24T21:12:02Z",
    "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
@@ -6119,10 +6065,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "gogs/gogs": {
-   "stars": 48026,
+   "stars": 48027,
    "created_at": "2014-02-12T01:57:08Z",
    "pushed_at": "2026-12-01T23:33:50Z",
    "description": "The painless way to host your own Git service",
@@ -6142,12 +6088,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-19",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "simstudioai/sim": {
-   "stars": 30254,
+   "stars": 30258,
    "created_at": "2025-01-05T22:47:49Z",
-   "pushed_at": "2026-12-03T22:06:11Z",
+   "pushed_at": "2026-12-04T07:25:04Z",
    "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.",
    "topics": [
     "agent-workflow",
@@ -6165,12 +6111,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ag-ui-protocol/ag-ui": {
-   "stars": 22566,
+   "stars": 22601,
    "created_at": "2025-05-07T12:49:37Z",
-   "pushed_at": "2026-12-03T21:56:39Z",
+   "pushed_at": "2026-12-04T10:29:03Z",
    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
    "topics": [
     "ag-ui-protocol",
@@ -6183,7 +6129,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "eigent-ai/eigent": {
    "stars": 15965,
@@ -6205,12 +6151,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kedro-org/kedro": {
    "stars": 11074,
    "created_at": "2019-04-18T10:29:56Z",
-   "pushed_at": "2026-12-03T20:55:42Z",
+   "pushed_at": "2026-12-04T11:32:23Z",
    "description": "Kedro is a toolbox for production-ready data science. It uses software engineering best practices to help you create data engineering and data science pipelines that are reproducible, maintainable, an",
    "topics": [
     "agentic-ai",
@@ -6227,12 +6173,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "iflytek/astron-agent": {
    "stars": 8936,
    "created_at": "2025-09-19T08:46:01Z",
-   "pushed_at": "2026-12-03T11:55:03Z",
+   "pushed_at": "2026-12-04T10:48:45Z",
    "description": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",
    "topics": [
     "agent",
@@ -6250,12 +6196,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "kyegomez/swarms": {
-   "stars": 7417,
+   "stars": 7422,
    "created_at": "2023-05-11T01:09:00Z",
-   "pushed_at": "2026-12-03T21:51:52Z",
+   "pushed_at": "2026-12-04T03:11:03Z",
    "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
    "topics": [
     "agentic-ai",
@@ -6273,12 +6219,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ArcReel/ArcReel": {
-   "stars": 7038,
+   "stars": 7064,
    "created_at": "2026-02-07T08:17:10Z",
-   "pushed_at": "2026-12-03T06:08:14Z",
+   "pushed_at": "2026-12-04T08:50:25Z",
    "description": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
    "topics": [
     "agentic-workflow",
@@ -6296,10 +6242,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "KunAgent/Kun": {
-   "stars": 6387,
+   "stars": 6385,
    "created_at": "2026-05-21T13:22:06Z",
    "pushed_at": "2026-12-01T03:26:38Z",
    "description": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI.",
@@ -6319,12 +6265,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ModelEngine-Group/nexent": {
-   "stars": 6325,
+   "stars": 6329,
    "created_at": "2025-04-28T10:44:33Z",
-   "pushed_at": "2026-12-03T12:51:02Z",
+   "pushed_at": "2026-12-04T10:15:50Z",
    "description": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedbac",
    "topics": [
     "agent",
@@ -6342,7 +6288,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "rllm-org/rllm": {
    "stars": 5936,
@@ -6365,7 +6311,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "AhmadHassan-BTed/AutoSwarm-Shadow-Adapter": {
    "stars": 5153,
@@ -6388,7 +6334,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "formkit/formkit": {
    "stars": 4786,
@@ -6411,7 +6357,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "ombharatiya/ai-system-design-guide": {
    "stars": 4726,
@@ -6434,10 +6380,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "algorithmicsuperintelligence/optillm": {
-   "stars": 4349,
+   "stars": 4350,
    "created_at": "2024-08-22T19:46:07Z",
    "pushed_at": "2026-11-16T09:30:10Z",
    "description": "Optimizing inference proxy for LLMs",
@@ -6457,10 +6403,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "microfeed/microfeed": {
-   "stars": 4145,
+   "stars": 4146,
    "created_at": "2020-05-25T03:50:26Z",
    "pushed_at": "2026-11-30T20:04:28Z",
    "description": "an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, documents, and curated urls.",
@@ -6480,10 +6426,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-24",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "tutti-os/tutti": {
-   "stars": 3990,
+   "stars": 3991,
    "created_at": "2026-06-12T12:29:05Z",
    "pushed_at": "2026-11-24T09:44:00Z",
    "description": "Where people and agents build in tune.",
@@ -6503,10 +6449,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-25",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "eracle/OpenOutreach": {
-   "stars": 3937,
+   "stars": 3940,
    "created_at": "2016-10-07T18:10:30Z",
    "pushed_at": "2026-12-03T21:47:25Z",
    "description": "Open-source AI agent for B2B lead generation — describe your product, it finds the people who fit, explains why each one does, and emails them from your mailbox. Self-hosted CLI, one install.",
@@ -6526,10 +6472,10 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "Netflix/maestro": {
-   "stars": 3864,
+   "stars": 3863,
    "created_at": "2024-04-17T01:15:56Z",
    "pushed_at": "2026-11-06T19:34:52Z",
    "description": "Maestro: Netflix’s Workflow Orchestrator",
@@ -6549,7 +6495,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "metorial/metorial": {
    "stars": 3385,
@@ -6570,12 +6516,12 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "video-db/call.md": {
    "stars": 2707,
    "created_at": "2026-02-25T12:05:19Z",
-   "pushed_at": "2026-11-18T01:04:40Z",
+   "pushed_at": "2026-12-04T07:55:55Z",
    "description": "Turn meetings into live agent loops. Record, transcribe, and analyze meetings with real-time AI intelligence — before, during, and after calls.",
    "topics": [
     "agentic-ai",
@@ -6592,7 +6538,7 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
   },
   "romainsimon/paperasse": {
    "stars": 2651,
@@ -6615,10 +6561,33 @@
     "topic:agentic-workflow"
    ],
    "first_seen": "2026-11-14",
-   "last_matched": "2026-12-03"
+   "last_matched": "2026-12-04"
+  },
+  "genspark-ai/genoffice": {
+   "stars": 13339,
+   "created_at": "2026-07-31T09:40:58Z",
+   "pushed_at": "2026-12-04T09:31:01Z",
+   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "claude-code",
+    "cli",
+    "codex",
+    "cursor",
+    "docx",
+    "excel",
+    "libreoffice-alternative",
+    "local-first"
+   ],
+   "sources": [
+    "kw:\"agent skills\""
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-02"
   },
   "ythx-101/live-panel-skill": {
-   "stars": 882,
+   "stars": 883,
    "created_at": "2026-10-03T16:53:36Z",
    "pushed_at": "2026-11-12T18:52:35Z",
    "description": "Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — as mp4 or a looping web page. 动态架构图 / age",
@@ -6661,10 +6630,45 @@
    "first_seen": "2026-11-14",
    "last_matched": "2026-12-02"
   },
+  "obie/auto-handoff": {
+   "stars": 106,
+   "created_at": "2026-10-04T14:53:27Z",
+   "pushed_at": "2026-10-20T21:48:53Z",
+   "description": "Claude Code plugin that writes a handoff document before an idle session's prompt cache goes cold",
+   "topics": [],
+   "sources": [
+    "new:\"claude code plugin\""
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-02"
+  },
+  "Sev7eEn7/dsh-sieve": {
+   "stars": 114,
+   "created_at": "2026-10-04T12:30:42Z",
+   "pushed_at": "2026-11-01T03:34:19Z",
+   "description": "dsh-sieve: context engineering & token optimization plugin for DeepSeek Harness (DSH) — tool output filtering, context pruning, progressive skill disclosure. 36% smaller payload in offline replay. DSH",
+   "topics": [
+    "agent-tools",
+    "ai-agent",
+    "ai-coding",
+    "coding-agent",
+    "context-engineering",
+    "context-management",
+    "context-pruning",
+    "context-window",
+    "cordis",
+    "deepseek"
+   ],
+   "sources": [
+    "new:\"context engineering\""
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-02"
+  },
   "WenyuChiou/awesome-agentic-ai-zh": {
-   "stars": 9039,
+   "stars": 9075,
    "created_at": "2026-05-04T22:18:51Z",
-   "pushed_at": "2026-12-03T19:32:06Z",
+   "pushed_at": "2026-12-04T02:30:24Z",
    "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
    "topics": [
     "agentic-ai",
@@ -6684,8 +6688,28 @@
    "first_seen": "2026-11-14",
    "last_matched": "2026-12-02"
   },
+  "nizos/tdd-guard": {
+   "stars": 2398,
+   "created_at": "2025-07-07T09:14:14Z",
+   "pushed_at": "2026-11-03T19:34:03Z",
+   "description": "Automated TDD enforcement for Claude Code",
+   "topics": [
+    "agentic-coding",
+    "automation",
+    "claude-code",
+    "code-quality",
+    "hooks",
+    "llm-tools",
+    "tdd"
+   ],
+   "sources": [
+    "topic:agentic-coding"
+   ],
+   "first_seen": "2026-11-14",
+   "last_matched": "2026-12-02"
+  },
   "QingYunA/answer-me-with-html": {
-   "stars": 6805,
+   "stars": 6822,
    "created_at": "2026-10-02T09:57:40Z",
    "pushed_at": "2026-12-03T12:47:17Z",
    "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
@@ -6743,7 +6767,7 @@
    "last_matched": "2026-12-01"
   },
   "WakeUp-Jin/Practical-Guide-to-Context-Engineering": {
-   "stars": 857,
+   "stars": 858,
    "created_at": "2025-09-12T09:24:44Z",
    "pushed_at": "2026-11-01T10:48:11Z",
    "description": "大模型应用开发 -上下文工程与运行空间实践指南，上下文工程是设计原则，Agent Harness 是构建目标，本项目的目标，是为开发者和研究者提供一份大模型应用开发的骨架思路",
@@ -6758,7 +6782,7 @@
    "last_matched": "2026-12-01"
   },
   "hyhmrright/brooks-lint": {
-   "stars": 1599,
+   "stars": 1600,
    "created_at": "2026-03-26T11:40:33Z",
    "pushed_at": "2026-12-02T00:37:10Z",
    "description": "Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs and counterexamples fo",
@@ -6781,9 +6805,9 @@
    "last_matched": "2026-12-01"
   },
   "gamedev-skills/awesome-gamedev-agent-skills": {
-   "stars": 13079,
+   "stars": 13170,
    "created_at": "2026-06-24T07:18:39Z",
-   "pushed_at": "2026-11-30T08:07:53Z",
+   "pushed_at": "2026-12-04T09:42:08Z",
    "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
    "topics": [
     "agent-skills",
@@ -6816,7 +6840,7 @@
    "last_matched": "2026-11-30"
   },
   "op7418/guizang-ppt-skill": {
-   "stars": 30830,
+   "stars": 30871,
    "created_at": "2026-04-23T13:23:07Z",
    "pushed_at": "2026-10-30T12:45:28Z",
    "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
@@ -6839,7 +6863,7 @@
    "last_matched": "2026-11-29"
   },
   "nanaism/yomiyasu": {
-   "stars": 3646,
+   "stars": 3651,
    "created_at": "2026-09-30T11:49:32Z",
    "pushed_at": "2026-11-25T08:20:26Z",
    "description": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
@@ -6885,7 +6909,7 @@
    "last_matched": "2026-11-28"
   },
   "renezander030/capcut-cli": {
-   "stars": 1288,
+   "stars": 1293,
    "created_at": "2026-04-13T08:19:44Z",
    "pushed_at": "2026-11-29T01:55:32Z",
    "description": "Independent, unofficial CLI to edit CapCut and JianYing (剪映) projects — subtitles, timing, speed, volume, templates, cut long-form to shorts. No API needed, reads draft_content.json and draft_info.jso",
@@ -6957,7 +6981,7 @@
    "last_matched": "2026-11-27"
   },
   "datawhalechina/deepagents-in-action": {
-   "stars": 3044,
+   "stars": 3045,
    "created_at": "2026-05-05T08:14:44Z",
    "pushed_at": "2026-11-24T17:10:26Z",
    "description": "📚 《Deep Agents 实战》—— LangChain 官方大使出品，基于 LangChain / LangGraph 生态，从零构建生产级 AI Agent 的完整指南",
@@ -6980,7 +7004,7 @@
    "last_matched": "2026-11-27"
   },
   "EpicGames/unreal-engine-skills-for-claude-code-plugin": {
-   "stars": 2063,
+   "stars": 2067,
    "created_at": "2026-06-08T19:59:22Z",
    "pushed_at": "2026-10-27T21:36:42Z",
    "description": "",
@@ -7015,7 +7039,7 @@
    "last_matched": "2026-11-26"
   },
   "cocoindex-io/cocoindex-code": {
-   "stars": 3006,
+   "stars": 3005,
    "created_at": "2026-02-01T02:16:56Z",
    "pushed_at": "2026-11-25T17:41:41Z",
    "description": "A super light-weight embedded code search engine CLI (AST based) that just works -  improves speed and efficiency for coding agent  🌟 Star if you like it!",
@@ -7038,9 +7062,9 @@
    "last_matched": "2026-11-26"
   },
   "onlook-dev/onlook": {
-   "stars": 28153,
+   "stars": 28162,
    "created_at": "2024-06-25T19:16:02Z",
-   "pushed_at": "2026-12-03T20:56:19Z",
+   "pushed_at": "2026-12-04T05:16:45Z",
    "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers an",
    "topics": [
     "ai",
@@ -7082,7 +7106,7 @@
    "last_matched": "2026-11-25"
   },
   "Ryze-AI-Adgent/marketing-engineering-skills": {
-   "stars": 8788,
+   "stars": 8850,
    "created_at": "2026-01-21T10:15:35Z",
    "pushed_at": "2026-12-03T02:42:14Z",
    "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport",
@@ -7101,13 +7125,13 @@
    "sources": [
     "topic:claude-skills"
    ],
-   "first_seen": "2026-12-03",
-   "last_matched": "2026-12-03"
+   "first_seen": "2026-12-04",
+   "last_matched": "2026-12-04"
   },
   "fcakyon/claude-codex-settings": {
    "stars": 1226,
    "created_at": "2025-07-09T07:46:08Z",
-   "pushed_at": "2026-12-03T04:12:53Z",
+   "pushed_at": "2026-12-04T05:30:55Z",
    "description": "Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support.",
    "topics": [
     "ai-agents",
@@ -7151,7 +7175,7 @@
    "last_matched": "2026-11-25"
   },
   "google-deepmind/robotics-antigravity-plugin": {
-   "stars": 508,
+   "stars": 514,
    "created_at": "2026-11-16T18:50:28Z",
    "pushed_at": "2026-11-25T02:50:22Z",
    "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
@@ -7175,7 +7199,7 @@
    "last_matched": "2026-11-25"
   },
   "googleworkspace/cli": {
-   "stars": 32623,
+   "stars": 32632,
    "created_at": "2026-03-02T19:46:06Z",
    "pushed_at": "2026-11-24T22:05:55Z",
    "description": " Community CLI for Google Workspace APIs.",
@@ -7219,7 +7243,7 @@
    "last_matched": "2026-11-24"
   },
   "Hainrixz/the-architect": {
-   "stars": 595,
+   "stars": 596,
    "created_at": "2026-03-31T04:18:20Z",
    "pushed_at": "2026-10-25T06:01:41Z",
    "description": "A Claude Code plugin that interviews you, designs the whole architecture, and writes a self-contained blueprint another Claude Code instance builds from with zero context — EARS acceptance criteria an",
@@ -7266,7 +7290,7 @@
    "last_matched": "2026-11-24"
   },
   "safety-research/thimble": {
-   "stars": 124,
+   "stars": 125,
    "created_at": "2026-09-25T18:07:24Z",
    "pushed_at": "2026-11-25T02:40:09Z",
    "description": "thimble is a Claude Code plugin for making sense of agent outputs",
@@ -7301,7 +7325,7 @@
    "last_matched": "2026-11-24"
   },
   "kharmanskyi/open-steps": {
-   "stars": 795,
+   "stars": 796,
    "created_at": "2026-08-25T14:24:24Z",
    "pushed_at": "2026-12-02T19:53:30Z",
    "description": "Plain-language agent skills for Claude Code, Codex, Cursor and Gemini CLI: honest session reports, straight verdicts, steps you can follow. MIT.",
@@ -7326,7 +7350,7 @@
   "sno-ai/sno-station": {
    "stars": 1027,
    "created_at": "2026-09-19T06:55:24Z",
-   "pushed_at": "2026-12-02T05:02:45Z",
+   "pushed_at": "2026-12-04T01:37:21Z",
    "description": "When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on one squad: they hand work to each other a",
    "topics": [
     "agent-memory",
@@ -7347,9 +7371,9 @@
    "last_matched": "2026-11-24"
   },
   "the-open-engine/zeroshot": {
-   "stars": 2296,
+   "stars": 2302,
    "created_at": "2025-12-25T17:12:45Z",
-   "pushed_at": "2026-12-03T10:39:23Z",
+   "pushed_at": "2026-12-04T09:39:06Z",
    "description": "The software factory factory. Build your own software factory for Claude Code, Codex and other coding agents, as a graph the engine enforces. Runs locally on your subscription.",
    "topics": [
     "agent-harness",
@@ -7370,7 +7394,7 @@
    "last_matched": "2026-11-24"
   },
   "Moessif/code-video-showcase": {
-   "stars": 606,
+   "stars": 608,
    "created_at": "2026-10-24T14:02:58Z",
    "pushed_at": "2026-10-28T06:20:54Z",
    "description": "A pure-code beat-synced showcase-video Agent Skill: HTML/Canvas/SVG/Three.js frame-by-frame + Python numpy/scipy score + FFmpeg. No generative models.",
@@ -7382,7 +7406,7 @@
    "last_matched": "2026-11-23"
   },
   "memodb-io/Acontext": {
-   "stars": 3694,
+   "stars": 3693,
    "created_at": "2025-07-16T13:15:48Z",
    "pushed_at": "2026-10-24T15:23:36Z",
    "description": "Agent Skills as a Memory Layer",
@@ -7404,31 +7428,8 @@
    "first_seen": "2026-11-14",
    "last_matched": "2026-11-23"
   },
-  "persiyanov/herdr-reviewr": {
-   "stars": 1043,
-   "created_at": "2026-06-26T12:50:56Z",
-   "pushed_at": "2026-11-28T06:13:32Z",
-   "description": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.",
-   "topics": [
-    "agentic-coding",
-    "ai-agents",
-    "claude-code",
-    "cli",
-    "code-review",
-    "code-review-tool",
-    "codex",
-    "coding-agents",
-    "developer-tools",
-    "diff"
-   ],
-   "sources": [
-    "topic:agentic-coding"
-   ],
-   "first_seen": "2026-11-20",
-   "last_matched": "2026-11-23"
-  },
   "a5c-ai/babysitter": {
-   "stars": 1950,
+   "stars": 1954,
    "created_at": "2026-01-05T15:26:53Z",
    "pushed_at": "2026-11-01T17:01:59Z",
    "description": "Babysitter enforces obedience on agentic workforces and enables them to manage extremely complex tasks and workflows through deterministic, hallucination-free self-orchestration",
@@ -7474,7 +7475,7 @@
    "last_matched": "2026-11-22"
   },
   "lhlGitHub/threejs-architecture-effects": {
-   "stars": 787,
+   "stars": 792,
    "created_at": "2026-09-22T03:01:05Z",
    "pushed_at": "2026-09-22T03:27:27Z",
    "description": "An Agent Skill for building interactive, self-assembling 3D architecture with Three.js.  一个用 Three.js 生成可交互、可动态建造 3D 建筑的 Agent Skill。",
@@ -7486,9 +7487,9 @@
    "last_matched": "2026-11-21"
   },
   "Innei/artideck": {
-   "stars": 1143,
+   "stars": 1150,
    "created_at": "2026-10-19T10:05:43Z",
-   "pushed_at": "2026-12-03T19:26:40Z",
+   "pushed_at": "2026-12-04T10:33:37Z",
    "description": "Artideck — Artifacts for coding agents, made to decide with you. Your agent draws artboards, design docs, whiteboards, decks, and verify reports; you pick, comment, and pass right on the page.",
    "topics": [
     "agent-skills",
@@ -7510,7 +7511,7 @@
    "last_matched": "2026-11-27"
   },
   "nidhinjs/prompt-master": {
-   "stars": 16557,
+   "stars": 16571,
    "created_at": "2026-03-11T16:25:43Z",
    "pushed_at": "2026-10-22T13:26:18Z",
    "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
@@ -7527,7 +7528,7 @@
    "last_matched": "2026-11-21"
   },
   "unicodef1wn/lauren-poteto-rules": {
-   "stars": 156,
+   "stars": 159,
    "created_at": "2026-09-21T16:44:51Z",
    "pushed_at": "2026-09-21T16:53:14Z",
    "description": "Engineering rules for building trustworthy coding-agent workflows, inspired by Lauren Tan.",
@@ -7547,7 +7548,7 @@
    "last_matched": "2026-11-20"
   },
   "openqodex/openqodex": {
-   "stars": 1241,
+   "stars": 1243,
    "created_at": "2026-10-02T06:19:06Z",
    "pushed_at": "2026-12-02T14:18:20Z",
    "description": "Open source AI code review for coding agents. A separate reviewer checks every change your agent writes before you push, in Claude Code, Codex, Cursor and Cline. No account or key of its own.",
@@ -7570,7 +7571,7 @@
    "last_matched": "2026-11-20"
   },
   "OpenNSWM-Lab/FAROS": {
-   "stars": 3055,
+   "stars": 3056,
    "created_at": "2026-05-13T09:56:01Z",
    "pushed_at": "2026-10-21T12:30:47Z",
    "description": "A blueprint-driven AutoResearch runtime for orchestrating AI research workflows from idea generation and experiments to paper writing and peer review.",
@@ -7593,7 +7594,7 @@
    "last_matched": "2026-11-20"
   },
   "wuyoscar/jev-skill": {
-   "stars": 688,
+   "stars": 690,
    "created_at": "2026-09-20T02:35:26Z",
    "pushed_at": "2026-12-01T20:55:10Z",
    "description": "An awesome collection of Jev use cases, workflows, and agent skills.",
@@ -7642,7 +7643,7 @@
   "microsoft/power-platform-skills": {
    "stars": 1210,
    "created_at": "2026-01-21T18:25:14Z",
-   "pushed_at": "2026-12-03T21:34:38Z",
+   "pushed_at": "2026-12-04T09:19:53Z",
    "description": "A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.",
    "topics": [
     "claude-code-plugin",
@@ -7662,7 +7663,7 @@
   "redhat-et/ripwire": {
    "stars": 2592,
    "created_at": "2026-07-29T15:58:33Z",
-   "pushed_at": "2026-12-03T20:42:28Z",
+   "pushed_at": "2026-12-03T22:25:43Z",
    "description": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall",
    "topics": [
     "agent-tools",
@@ -7728,7 +7729,7 @@
    "last_matched": "2026-11-19"
   },
   "klad-app/klad": {
-   "stars": 358,
+   "stars": 359,
    "created_at": "2026-11-04T15:19:25Z",
    "pushed_at": "2026-12-03T10:01:20Z",
    "description": "A drawing app built for agent/human collaboration",
@@ -7746,7 +7747,7 @@
    "last_matched": "2026-11-18"
   },
   "Oldcircle/geo-sleuth": {
-   "stars": 8141,
+   "stars": 8167,
    "created_at": "2026-09-18T08:51:34Z",
    "pushed_at": "2026-12-02T10:45:00Z",
    "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CL",
@@ -7781,7 +7782,7 @@
    "last_matched": "2026-11-17"
   },
   "GoogleChrome/modern-web-guidance": {
-   "stars": 28921,
+   "stars": 29026,
    "created_at": "2026-03-23T17:49:14Z",
    "pushed_at": "2026-12-02T19:52:33Z",
    "description": "Keep your coding agent up to date with the latest web best practices",
@@ -7811,7 +7812,7 @@
    "last_matched": "2026-11-16"
   },
   "tamaratran/fast-jev-compaction": {
-   "stars": 8043,
+   "stars": 8045,
    "created_at": "2026-09-17T05:57:20Z",
    "pushed_at": "2026-09-18T04:45:31Z",
    "description": "Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbati",
@@ -7835,7 +7836,7 @@
    "last_matched": "2026-11-16"
   },
   "gosom/google-maps-scraper": {
-   "stars": 8602,
+   "stars": 8614,
    "created_at": "2023-04-22T14:35:13Z",
    "pushed_at": "2026-11-28T11:14:41Z",
    "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent ",
@@ -7870,7 +7871,7 @@
    "last_matched": "2026-11-15"
   },
   "humanlayer/advanced-context-engineering-for-coding-agents": {
-   "stars": 2859,
+   "stars": 2860,
    "created_at": "2025-08-29T17:55:00Z",
    "pushed_at": "2026-10-16T00:22:05Z",
    "description": "",
@@ -7905,7 +7906,7 @@
    "last_matched": "2026-11-15"
   },
   "deanpeters/Product-Manager-Skills": {
-   "stars": 8238,
+   "stars": 8247,
    "created_at": "2026-02-05T02:16:46Z",
    "pushed_at": "2026-11-13T15:19:58Z",
    "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
@@ -7923,9 +7924,9 @@
    "last_matched": "2026-11-14"
   },
   "cortexkit/magic-context": {
-   "stars": 2587,
+   "stars": 2592,
    "created_at": "2026-03-26T12:27:01Z",
-   "pushed_at": "2026-12-03T22:08:32Z",
+   "pushed_at": "2026-12-04T11:24:22Z",
    "description": "Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit.",
    "topics": [
     "agent-framework",
@@ -7961,7 +7962,7 @@
    "last_matched": "2026-11-14"
   },
   "squall01337/mixamo-llm-mocap": {
-   "stars": 470,
+   "stars": 473,
    "created_at": "2026-08-17T21:05:02Z",
    "pushed_at": "2026-09-26T21:42:14Z",
    "description": "Turn any video into a Mixamo-rig animation - GVHMR estimator, spec-driven retarget, FK apply in Blender via MCP. Works with any Mixamo character; built to be operated end-to-end by an AI agent.",
