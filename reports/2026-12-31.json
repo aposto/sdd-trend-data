@@ -1,0 +1,939 @@
+{
+ "as_of": "2026-12-31T03:41:58Z",
+ "snapshot": "2026-12-31",
+ "repos": [
+  {
+   "repo": "github/spec-kit",
+   "group": "spec",
+   "stars": 157688,
+   "forks": 14133,
+   "created": "2025-08",
+   "release": "v1.5.1",
+   "release_at": "2026-12-15T17:14:11Z",
+   "commits_7d": 0,
+   "archived": false,
+   "avg_life": 317.7914578369242,
+   "delta_7d": 977,
+   "avg_7d": 139.19650940176015,
+   "base_7d": "2026-12-24",
+   "delta_30d": 4451,
+   "avg_30d": 150.06034544989845,
+   "base_30d": "2026-12-01",
+   "trend": 0.47219754260009855,
+   "released_this_week": false
+  },
+  {
+   "repo": "Fission-AI/OpenSpec",
+   "group": "spec",
+   "stars": 78120,
+   "forks": 5329,
+   "created": "2025-08",
+   "release": "v2.5.0",
+   "release_at": "2026-12-29T04:22:35Z",
+   "commits_7d": 19,
+   "archived": false,
+   "avg_life": 152.36646014008724,
+   "delta_7d": 407,
+   "avg_7d": 57.98667280093795,
+   "base_7d": "2026-12-24",
+   "delta_30d": 1974,
+   "avg_30d": 66.5511395008087,
+   "base_30d": "2026-12-01",
+   "trend": 0.43678339340312117,
+   "released_this_week": true
+  },
+  {
+   "repo": "bmad-code-org/BMAD-METHOD",
+   "group": "spec",
+   "stars": 57563,
+   "forks": 6309,
+   "created": "2025-04",
+   "release": "v7.3.0",
+   "release_at": "2026-12-23T04:08:16Z",
+   "commits_7d": 0,
+   "archived": false,
+   "avg_life": 91.87544484636601,
+   "delta_7d": 296,
+   "avg_7d": 42.17212567340942,
+   "base_7d": "2026-12-24",
+   "delta_30d": 1570,
+   "avg_30d": 52.93074418250743,
+   "base_30d": "2026-12-01",
+   "trend": 0.5761141540159957,
+   "released_this_week": false
+  },
+  {
+   "repo": "modu-ai/moai-adk",
+   "group": "spec",
+   "stars": 1285,
+   "forks": 226,
+   "created": "2025-09",
+   "release": "moai-adk-v4.2652.2",
+   "release_at": "2026-12-26T01:22:48Z",
+   "commits_7d": 37,
+   "archived": false,
+   "avg_life": 2.7305132867690443,
+   "delta_7d": 2,
+   "avg_7d": 0.28494679509060417,
+   "base_7d": "2026-12-24",
+   "delta_30d": 21,
+   "avg_30d": 0.7079908457532841,
+   "base_30d": "2026-12-01",
+   "trend": 0.25928855544630364,
+   "released_this_week": true
+  },
+  {
+   "repo": "open-gsd/gsd-core",
+   "group": "loop",
+   "stars": 12740,
+   "forks": 956,
+   "created": "2026-05",
+   "release": "v1.26.0",
+   "release_at": "2026-12-26T18:28:14Z",
+   "commits_7d": 118,
+   "archived": false,
+   "avg_life": 57.214566631894805,
+   "delta_7d": 206,
+   "avg_7d": 29.349519894332232,
+   "base_7d": "2026-12-24",
+   "delta_30d": 775,
+   "avg_30d": 26.12823359327596,
+   "base_30d": "2026-12-01",
+   "trend": 0.4566710041059811,
+   "released_this_week": true
+  },
+  {
+   "repo": "open-gsd/gsd-pi",
+   "group": "loop",
+   "stars": 1463,
+   "forks": 133,
+   "created": "2026-05",
+   "release": "v1.24.3",
+   "release_at": "2026-12-30T01:20:10Z",
+   "commits_7d": 170,
+   "archived": false,
+   "avg_life": 6.569572164845311,
+   "delta_7d": 11,
+   "avg_7d": 1.5672073729983231,
+   "base_7d": "2026-12-24",
+   "delta_30d": 64,
+   "avg_30d": 2.1576863870576277,
+   "base_30d": "2026-12-01",
+   "trend": 0.32843636281274236,
+   "released_this_week": true
+  },
+  {
+   "repo": "awslabs/aidlc-workflows",
+   "group": "loop",
+   "stars": 7662,
+   "forks": 1326,
+   "created": "2025-11",
+   "release": "v2.12.0",
+   "release_at": "2026-12-09T19:57:33Z",
+   "commits_7d": 124,
+   "archived": false,
+   "avg_life": 18.586534916883814,
+   "delta_7d": 569,
+   "avg_7d": 81.0673632032769,
+   "base_7d": "2026-12-24",
+   "delta_30d": 1320,
+   "avg_30d": 44.50228173306357,
+   "base_30d": "2026-12-01",
+   "trend": 2.3943291168618073,
+   "released_this_week": false
+  },
+  {
+   "repo": "mattpocock/skills",
+   "group": "skills",
+   "stars": 362583,
+   "forks": 30659,
+   "created": "2026-02",
+   "release": "v1.3.2",
+   "release_at": "2026-10-29T10:27:41Z",
+   "commits_7d": 6,
+   "archived": false,
+   "avg_life": 1096.4611068537108,
+   "delta_7d": 6275,
+   "avg_7d": 894.0205695967707,
+   "base_7d": "2026-12-24",
+   "delta_30d": 25814,
+   "avg_30d": 870.289318679775,
+   "base_30d": "2026-12-01",
+   "trend": 0.793725662715995,
+   "released_this_week": false
+  },
+  {
+   "repo": "obra/superpowers",
+   "group": "skills",
+   "stars": 346210,
+   "forks": 30670,
+   "created": "2025-10",
+   "release": "v7.1.0",
+   "release_at": "2026-12-12T00:03:32Z",
+   "commits_7d": 0,
+   "archived": false,
+   "avg_life": 773.9458827303916,
+   "delta_7d": 3260,
+   "avg_7d": 464.46327599768483,
+   "base_7d": "2026-12-24",
+   "delta_30d": 14941,
+   "avg_30d": 503.7186298285627,
+   "base_30d": "2026-12-01",
+   "trend": 0.6508447697292498,
+   "released_this_week": false
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "group": "skills",
+   "stars": 127608,
+   "forks": 13285,
+   "created": "2026-02",
+   "release": "0.6.22",
+   "release_at": "2026-12-30T03:30:25Z",
+   "commits_7d": 42,
+   "archived": false,
+   "avg_life": 400.8964684791031,
+   "delta_7d": 1100,
+   "avg_7d": 156.7207372998323,
+   "base_7d": "2026-12-24",
+   "delta_30d": 5868,
+   "avg_30d": 197.83287061334624,
+   "base_30d": "2026-12-01",
+   "trend": 0.4934762118605651,
+   "released_this_week": true
+  },
+  {
+   "repo": "google/elephant-goldfish-model",
+   "group": "skills",
+   "stars": 28750,
+   "forks": 2163,
+   "created": "2026-09",
+   "release": "v0.2.0",
+   "release_at": "2026-12-04T01:28:10Z",
+   "commits_7d": 6,
+   "archived": false,
+   "avg_life": 265.0603129589737,
+   "delta_7d": 647,
+   "avg_7d": 92.18028821181045,
+   "base_7d": "2026-12-24",
+   "delta_30d": 4437,
+   "avg_30d": 149.5883515527296,
+   "base_30d": "2026-12-01",
+   "trend": 0.5643559002961074,
+   "released_this_week": false
+  },
+  {
+   "repo": "EveryInc/compound-engineering-plugin",
+   "group": "candidate",
+   "stars": 26594,
+   "forks": 2030,
+   "created": "2025-10",
+   "release": "compound-engineering-v3.43.0",
+   "release_at": "2026-12-28T07:00:18Z",
+   "commits_7d": 82,
+   "archived": false,
+   "avg_life": 59.45024063964411,
+   "delta_7d": 47,
+   "avg_7d": 6.696249684629199,
+   "base_7d": "2026-12-24",
+   "delta_30d": 307,
+   "avg_30d": 10.350151887917058,
+   "base_30d": "2026-12-01",
+   "trend": 0.1740977290681496,
+   "released_this_week": true
+  },
+  {
+   "repo": "buildermethods/agent-os",
+   "group": "candidate",
+   "stars": 5713,
+   "forks": 834,
+   "created": "2025-07",
+   "release": "v3.0.0",
+   "release_at": "2026-01-20T17:26:20Z",
+   "commits_7d": 0,
+   "archived": false,
+   "avg_life": 10.733495959819583,
+   "delta_7d": 5,
+   "avg_7d": 0.7123669877265104,
+   "base_7d": "2026-12-24",
+   "delta_30d": 60,
+   "avg_30d": 2.022830987866526,
+   "base_30d": "2026-12-01",
+   "trend": 0.188459658944198,
+   "released_this_week": false
+  },
+  {
+   "repo": "kirodotdev/Kiro",
+   "group": "candidate",
+   "stars": 4584,
+   "forks": 339,
+   "created": "2025-06",
+   "release": null,
+   "release_at": null,
+   "commits_7d": 0,
+   "archived": false,
+   "avg_life": 8.165971416081547,
+   "delta_7d": 15,
+   "avg_7d": 2.1371009631795315,
+   "base_7d": "2026-12-24",
+   "delta_30d": 72,
+   "avg_30d": 2.427397185439831,
+   "base_30d": "2026-12-01",
+   "trend": 0.2972576147718897,
+   "released_this_week": false
+  },
+  {
+   "repo": "gotalab/cc-sdd",
+   "group": "candidate",
+   "stars": 3824,
+   "forks": 287,
+   "created": "2025-07",
+   "release": "v3.1.0",
+   "release_at": "2026-09-23T07:30:18Z",
+   "commits_7d": 0,
+   "archived": false,
+   "avg_life": 7.188529651986399,
+   "delta_7d": 7,
+   "avg_7d": 0.9973137828171147,
+   "base_7d": "2026-12-24",
+   "delta_30d": 38,
+   "avg_30d": 1.2811262923154665,
+   "base_30d": "2026-12-01",
+   "trend": 0.17821812725797886,
+   "released_this_week": false
+  },
+  {
+   "repo": "backnotprop/pstack",
+   "group": "candidate",
+   "stars": 10276,
+   "forks": 706,
+   "created": "2026-05",
+   "release": null,
+   "release_at": null,
+   "commits_7d": 6,
+   "archived": false,
+   "avg_life": 47.12689583217884,
+   "delta_7d": 1265,
+   "avg_7d": 180.22884789480716,
+   "base_7d": "2026-12-24",
+   "delta_30d": 4665,
+   "avg_30d": 157.2751093066224,
+   "base_30d": "2026-12-01",
+   "trend": 3.337268592157792,
+   "released_this_week": false
+  }
+ ],
+ "top_weekly_gain": [
+  "mattpocock/skills",
+  "obra/superpowers",
+  "backnotprop/pstack",
+  "addyosmani/agent-skills",
+  "github/spec-kit"
+ ],
+ "accelerating": [
+  "backnotprop/pstack",
+  "awslabs/aidlc-workflows"
+ ],
+ "decelerating": [
+  "mattpocock/skills",
+  "obra/superpowers",
+  "bmad-code-org/BMAD-METHOD",
+  "google/elephant-goldfish-model",
+  "addyosmani/agent-skills",
+  "github/spec-kit",
+  "open-gsd/gsd-core",
+  "Fission-AI/OpenSpec",
+  "open-gsd/gsd-pi",
+  "kirodotdev/Kiro",
+  "modu-ai/moai-adk",
+  "buildermethods/agent-os",
+  "gotalab/cc-sdd",
+  "EveryInc/compound-engineering-plugin"
+ ],
+ "released_this_week": [
+  {
+   "repo": "Fission-AI/OpenSpec",
+   "tag": "v2.5.0",
+   "at": "2026-12-29T04:22:35Z"
+  },
+  {
+   "repo": "modu-ai/moai-adk",
+   "tag": "moai-adk-v4.2652.2",
+   "at": "2026-12-26T01:22:48Z"
+  },
+  {
+   "repo": "open-gsd/gsd-core",
+   "tag": "v1.26.0",
+   "at": "2026-12-26T18:28:14Z"
+  },
+  {
+   "repo": "open-gsd/gsd-pi",
+   "tag": "v1.24.3",
+   "at": "2026-12-30T01:20:10Z"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "tag": "0.6.22",
+   "at": "2026-12-30T03:30:25Z"
+  },
+  {
+   "repo": "EveryInc/compound-engineering-plugin",
+   "tag": "compound-engineering-v3.43.0",
+   "at": "2026-12-28T07:00:18Z"
+  }
+ ],
+ "candidates_ranked": [
+  {
+   "repo": "SnailSploit/Claude-Red",
+   "relevance": "핵심",
+   "stars": 13744,
+   "delta_7d": 429,
+   "avg_life": 45.523606838161896,
+   "created": "2026-03-04",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +429/주"
+   ],
+   "sources": [
+    "topic:claude-skills"
+   ],
+   "hn": null,
+   "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a spec",
+   "topics": [
+    "claude-ai",
+    "claude-pt",
+    "claude-skills",
+    "redteam",
+    "redteam-tools",
+    "skills"
+   ],
+   "score": 429
+  },
+  {
+   "repo": "Cuongb79/plandex",
+   "relevance": "핵심",
+   "stars": 573,
+   "delta_7d": 348,
+   "avg_life": 70.14745826833239,
+   "created": "2026-12-22",
+   "first_seen": "2026-12-25",
+   "signals": [
+    "급상승 +348/주",
+    "신생 고성장 70/일"
+   ],
+   "sources": [
+    "kw:\"coding agent\" workflow",
+    "new:\"coding agent\" workflow"
+   ],
+   "hn": null,
+   "description": "Plandex is a terminal-based coding agent for planning and executing multi-step development tasks, with sandboxed execution and diff review built in for Windows workflows.",
+   "topics": [
+    "cli",
+    "codex",
+    "command-line",
+    "cursor",
+    "developer-tools",
+    "git",
+    "multi-agent-systems",
+    "ollama-integration",
+    "plandex",
+    "plandex-alternatives"
+   ],
+   "score": 348
+  },
+  {
+   "repo": "O2eg/prompt-and-agent-engineering",
+   "relevance": "핵심",
+   "stars": 1684,
+   "delta_7d": 284,
+   "avg_life": 83.19030653989513,
+   "created": "2026-12-10",
+   "first_seen": "2026-12-14",
+   "signals": [
+    "신생 고성장 83/일"
+   ],
+   "sources": [
+    "topic:agentic-coding",
+    "topic:spec-driven-development"
+   ],
+   "hn": null,
+   "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+   "topics": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-agents",
+    "code-review",
+    "context-engineering",
+    "large-language-models",
+    "llm-evaluation",
+    "prompt-engineering",
+    "spec-driven-development",
+    "textbook"
+   ],
+   "score": 284
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "relevance": "주변",
+   "stars": 115971,
+   "delta_7d": 2239,
+   "avg_life": 446.1682095922634,
+   "created": "2026-04-15",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +2,239/주"
+   ],
+   "sources": [
+    "kw:\"agent skills\"",
+    "topic:agent-skills",
+    "topic:claude-skills"
+   ],
+   "hn": null,
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "architecture-diagram",
+    "claude-code",
+    "claude-skills",
+    "code-analysis",
+    "codex",
+    "coding-agents",
+    "deepseek-harness",
+    "developer-tools"
+   ],
+   "score": 2239
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "relevance": "주변",
+   "stars": 62404,
+   "delta_7d": 1958,
+   "avg_life": 274.83571399662003,
+   "created": "2026-05-18",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +1,958/주"
+   ],
+   "sources": [
+    "topic:agent-skills"
+   ],
+   "hn": null,
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
+   "topics": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context"
+   ],
+   "score": 1958
+  },
+  {
+   "repo": "paperclipai/paperclip",
+   "relevance": "주변",
+   "stars": 125757,
+   "delta_7d": 1773,
+   "avg_life": 414.3178174771696,
+   "created": "2026-03-02",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +1,773/주"
+   ],
+   "sources": [
+    "topic:agent-skills",
+    "topic:claude-skills"
+   ],
+   "hn": null,
+   "description": "The open-source app everyone uses to manage agents at work",
+   "topics": [
+    "acpx",
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-engineering",
+    "ai-governance",
+    "ai-tools",
+    "autonomous-agents",
+    "claude"
+   ],
+   "score": 1773
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "relevance": "주변",
+   "stars": 97284,
+   "delta_7d": 1449,
+   "avg_life": 87.25844409545928,
+   "created": "2023-12-12",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +1,449/주"
+   ],
+   "sources": [
+    "topic:context-engineering"
+   ],
+   "hn": null,
+   "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "topics": [
+    "agent-harness",
+    "agent-native-database",
+    "agentic-ai",
+    "agentic-retrieval",
+    "agentic-search",
+    "ai",
+    "ai-agents",
+    "context-engine",
+    "context-engineering",
+    "context-management"
+   ],
+   "score": 1449
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "relevance": "주변",
+   "stars": 56058,
+   "delta_7d": 1332,
+   "avg_life": 159.97722788847756,
+   "created": "2026-01-14",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +1,332/주"
+   ],
+   "sources": [
+    "kw:\"agent skills\"",
+    "topic:agent-skills"
+   ],
+   "hn": null,
+   "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows",
+    "antigravity",
+    "antigravity-skills",
+    "claude-code",
+    "claude-code-skills"
+   ],
+   "score": 1332
+  },
+  {
+   "repo": "bytedance/deer-flow",
+   "relevance": "주변",
+   "stars": 87886,
+   "delta_7d": 1142,
+   "avg_life": 145.739258069975,
+   "created": "2025-05-07",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +1,142/주"
+   ],
+   "sources": [
+    "topic:agentic-workflow"
+   ],
+   "hn": null,
+   "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta",
+   "topics": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "deep-research",
+    "harness",
+    "langchain",
+    "langgraph"
+   ],
+   "score": 1142
+  },
+  {
+   "repo": "nexu-io/open-design",
+   "relevance": "주변",
+   "stars": 114169,
+   "delta_7d": 874,
+   "avg_life": 462.2790359335873,
+   "created": "2026-04-28",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +874/주"
+   ],
+   "sources": [
+    "topic:agent-skills"
+   ],
+   "hn": null,
+   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "byok",
+    "claude-code-for-design",
+    "claude-design",
+    "codex-design",
+    "cursor-design",
+    "deepseek",
+    "deepseek-harness",
+    "design-systems"
+   ],
+   "score": 874
+  },
+  {
+   "repo": "ruvnet/ruflo",
+   "relevance": "주변",
+   "stars": 85759,
+   "delta_7d": 683,
+   "avg_life": 148.81939722579207,
+   "created": "2025-06-02",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +683/주"
+   ],
+   "sources": [
+    "topic:agentic-workflow"
+   ],
+   "hn": null,
+   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa",
+   "topics": [
+    "agent-memory",
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow",
+    "ai-agents",
+    "autonomous-agents",
+    "claude",
+    "claude-code",
+    "codex",
+    "hnsw"
+   ],
+   "score": 683
+  },
+  {
+   "repo": "alchaincyf/nuwa-skill",
+   "relevance": "주변",
+   "stars": 41663,
+   "delta_7d": 570,
+   "avg_life": 154.32769070214732,
+   "created": "2026-04-05",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +570/주"
+   ],
+   "sources": [
+    "topic:agent-skills",
+    "topic:claude-skills"
+   ],
+   "hn": null,
+   "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "decision-making",
+    "deepseek-harness",
+    "dsh-plugin"
+   ],
+   "score": 570
+  },
+  {
+   "repo": "nexu-io/opentv",
+   "relevance": "주변",
+   "stars": 2936,
+   "delta_7d": 568,
+   "avg_life": 178.34133748410244,
+   "created": "2026-12-14",
+   "first_seen": "2026-12-18",
+   "signals": [
+    "급상승 +568/주",
+    "신생 고성장 178/일"
+   ],
+   "sources": [
+    "kw:\"coding agent\" workflow",
+    "new:\"coding agent\" workflow"
+   ],
+   "hn": null,
+   "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "codex",
+    "deepseek",
+    "deepseek-harness",
+    "dramabox",
+    "dsh",
+    "dsh-plugin"
+   ],
+   "score": 568
+  },
+  {
+   "repo": "Tencent/LoopForge",
+   "relevance": "주변",
+   "stars": 7380,
+   "delta_7d": 336,
+   "avg_life": 47.30959825438124,
+   "created": "2026-07-28",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +336/주"
+   ],
+   "sources": [
+    "kw:\"coding agent\" workflow",
+    "topic:agentic-workflow"
+   ],
+   "hn": null,
+   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+   "topics": [
+    "agent-orchestration",
+    "agentic-workflow",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "code-review",
+    "codebuddy",
+    "codex",
+    "coding-agents",
+    "cursor"
+   ],
+   "score": 336
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "relevance": "주변",
+   "stars": 24300,
+   "delta_7d": 332,
+   "avg_life": 67.54712054467522,
+   "created": "2026-01-05",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +332/주"
+   ],
+   "sources": [
+    "kw:\"coding agent\" workflow"
+   ],
+   "hn": null,
+   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent",
+    "llm",
+    "mcp",
+    "openai",
+    "rust"
+   ],
+   "score": 332
+  },
+  {
+   "repo": "alchaincyf/huashu-design",
+   "relevance": "주변",
+   "stars": 33071,
+   "delta_7d": 319,
+   "avg_life": 129.4153412016382,
+   "created": "2026-04-19",
+   "first_seen": "2026-11-14",
+   "signals": [
+    "급상승 +319/주"
+   ],
+   "sources": [
+    "topic:claude-skills"
+   ],
+   "hn": null,
+   "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & a",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "animation",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "deepseek-harness",
+    "design"
+   ],
+   "score": 319
+  },
+  {
+   "repo": "AntigmaLabs/ante",
+   "relevance": "주변",
+   "stars": 2680,
+   "delta_7d": 183,
+   "avg_life": 7.201085088878753,
+   "created": "2025-12-23",
+   "first_seen": "2026-11-25",
+   "signals": [
+    "급상승 +183/주"
+   ],
+   "sources": [
+    "topic:agentic-coding"
+   ],
+   "hn": null,
+   "description": "Ghost in your shell. Ante is a self-contained agent harness with a highly optimized core. It works like Claude Code or Codex, with none of their dependencies or model constraints.",
+   "topics": [
+    "agent-harness",
+    "agent-runtime",
+    "agentic-coding",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "inference",
+    "llm",
+    "local-llm"
+   ],
+   "score": 183
+  },
+  {
+   "repo": "georgwinter89-cloud/wave-factory",
+   "relevance": "주변",
+   "stars": 139,
+   "delta_7d": null,
+   "avg_life": 16.532834807938777,
+   "created": "2026-12-22",
+   "first_seen": "2026-12-29",
+   "signals": [
+    "신생 고성장 17/일"
+   ],
+   "sources": [
+    "new:\"claude code plugin\""
+   ],
+   "hn": null,
+   "description": "Claude Code plugin that builds Rust projects with waves of parallel agents that check each other. With a live view in the browser. You decide what is merged.",
+   "topics": [
+    "agent-orchestration",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "anthropic",
+    "automated-testing",
+    "cargo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin"
+   ],
+   "score": 115.72984365557144
+  }
+ ],
+ "candidate_pool_size": 394,
+ "ecosystem_new_repos_by_month": {
+  "2026-08": 807,
+  "2026-09": 899,
+  "2026-10": 994,
+  "2026-11": 983
+ },
+ "missing_7d": [],
+ "missing_30d": []
+}
